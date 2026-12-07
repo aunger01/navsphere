@@ -1009,6 +1009,14 @@
               "description": "便民查询网（原51240便民查询网）一直致力于为网民提供方便、快捷的在线查询服务。",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "2_23",
+              "title": "茉灵导航",
+              "href": "https://88lin.github.io/",
+              "description": "收集实用工具与趣味项目的导航站，每个想法都有顺手的工具。",
+              "icon": "",
+              "enabled": true
             }
           ]
         },
@@ -1813,6 +1821,30 @@
               "description": "经典游戏在线网页版",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "8_18",
+              "title": "星际打车",
+              "href": "https://www.starroutex.com",
+              "description": "模拟地图打车与航线规划的趣味网页，可规划银河航线并进行语音导航，页面标题「星途导航」。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "8_19",
+              "title": "DSP极简网络",
+              "href": "https://dsponline.cn",
+              "description": "网页版《戴森球计划》简化移植，把空间、电网与传送带限制转化为无限画布上的自由放置与连线，操作更轻量，适合短时游玩。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "8_20",
+              "title": "80亿份之一",
+              "href": "https://1in8b.life/zh/",
+              "description": "基于真实统计数据的人生模拟网页游戏，无需注册即可随机生成角色，经历从出生到死亡的一生。",
+              "icon": "",
+              "enabled": true
             }
           ]
         },
@@ -2553,6 +2585,14 @@
           "enabled": true,
           "items": [
             {
+              "id": "16_20",
+              "title": "iOS启动器网页版",
+              "href": "https://silike.app/zh/",
+              "description": "在浏览器或安卓设备上直接运行 iOS(IPA) 应用的网页项目，无需 iPhone 或虚拟机；首次进入需下载约 57MB 系统，若提示系统无法打开，划掉后台重进即可。",
+              "icon": "",
+              "enabled": true
+            },
+            {
               "id": "16_2",
               "title": "Alt Store",
               "href": "https://altstore.io",
@@ -2677,6 +2717,14 @@
               "title": "Hood",
               "href": "https://hood.lision.dev/zh-cn/",
               "description": "iOS 18 及以上可用的隐私工具，为指定 App 加上锁定与临时隐藏，长按灵动岛即可重新开启保护。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "16_21",
+              "title": "ALink Apps+",
+              "href": "https://alinkgram.com/zh/apps/plus/",
+              "description": "ALink Apps 官网分发版，在 iPhone 上用手上的 APK 安装安卓应用并附带 Linux 终端；推荐用 TrollStore 安装运行，也可用自己的开发者账号签名安装。",
               "icon": "",
               "enabled": true
             }
@@ -3637,6 +3685,14 @@
               "title": "Kylebing 苹果参数",
               "href": "https://kylebing.cn/tools/apple/",
               "description": "苹果设备参数参考网站，含机型芯片等参数速查。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "22_68",
+              "title": "WorkBuddy 自动签到",
+              "href": "https://88lin.github.io/workbuddy-auto-signin/",
+              "description": "用本机登录态领取 WorkBuddy 签到积分与成长中心奖励，Windows 与 macOS 可设为每天 00:05 本地时间静默运行，不消耗 AI Token。",
               "icon": "",
               "enabled": true
             }
