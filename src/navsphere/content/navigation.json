@@ -765,6 +765,14 @@
               "description": "能真正接管并操控 iPhone 的 iOS Agent",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "66_51",
+              "title": "Atomic.chat",
+              "href": "https://atomic.chat",
+              "description": "本地离线运行开源大模型的免费开源客户端，支持 iOS/Android/macOS/Windows/Linux 多端；可跑 Gemma、Qwen、DeepSeek 等千余模型，全程离线私密、无需账号。手机需预留充足存储，35B 等大模型对硬件要求较高，低配设备建议选小参数模型。",
+              "icon": "",
+              "enabled": true
             }
           ]
         },
@@ -1807,14 +1815,6 @@
               "enabled": true
             },
             {
-              "id": "8_16",
-              "title": "Windows XP在线版",
-              "href": "https://windows-xp.kimi.site/",
-              "description": "在线模拟体验经典系统",
-              "icon": "",
-              "enabled": true
-            },
-            {
               "id": "8_17",
               "title": "侠盗飞车·罪恶都市在线版",
               "href": "https://gtavc.armdev.cn/",
@@ -1824,7 +1824,7 @@
             },
             {
               "id": "8_18",
-              "title": "星际打车",
+              "title": "银河航线导航",
               "href": "https://www.starroutex.com",
               "description": "模拟地图打车与航线规划的趣味网页，可规划银河航线并进行语音导航，页面标题「星途导航」。",
               "icon": "",
@@ -2585,14 +2585,6 @@
           "enabled": true,
           "items": [
             {
-              "id": "16_20",
-              "title": "iOS启动器网页版",
-              "href": "https://silike.app/zh/",
-              "description": "在浏览器或安卓设备上直接运行 iOS(IPA) 应用的网页项目，无需 iPhone 或虚拟机；首次进入需下载约 57MB 系统，若提示系统无法打开，划掉后台重进即可。",
-              "icon": "",
-              "enabled": true
-            },
-            {
               "id": "16_2",
               "title": "Alt Store",
               "href": "https://altstore.io",
@@ -2894,6 +2886,14 @@
               "title": "NOIR — 安卓隐私审计",
               "href": "https://verlintas.dev/noir/zh/",
               "description": "读取已安装应用能采集什么、发到哪里——权限、端点、数据流向——然后给你可回滚的处置。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "17_21",
+              "title": "啾咪",
+              "href": "https://jiumi.ybblab.com",
+              "description": "安卓应用行为监测与管理 App，可查看并管控手机上各应用的行为。官网全称「揪咪 Jiumi：安卓应用行为监测与管理 App」。",
               "icon": "",
               "enabled": true
             }
@@ -3441,22 +3441,6 @@
               "enabled": true
             },
             {
-              "id": "22_35",
-              "title": "DaedalOS",
-              "href": "https://dustinbrett.com",
-              "description": "在线DaedalOS系统（可解压缩包转格式）",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "22_36",
-              "title": "Virtual x86",
-              "href": " https://copy.sh/v86/",
-              "description": "在浏览器中运行KolibriOS、Linux或Windows 98",
-              "icon": "",
-              "enabled": true
-            },
-            {
               "id": "22_37",
               "title": "中文打字练习",
               "href": "https://barneyzhao.gitee.io/typing-cn/#/",
@@ -3879,6 +3863,47 @@
               "href": "https://tts.femoon.top/cn",
               "description": "在线文本转语音",
               "id": "24_16",
+              "icon": "",
+              "enabled": true
+            }
+          ]
+        },
+        {
+          "id": "70",
+          "title": "仿真系统",
+          "icon": "Star",
+          "description": "网页里直接启动并运行完整操作系统/桌面环境（Win/Linux/iOS/Android 等）",
+          "enabled": true,
+          "items": [
+            {
+              "id": "70_1",
+              "title": "iOS启动器网页版",
+              "href": "https://silike.app/zh/",
+              "description": "在浏览器或安卓设备上直接运行 iOS(IPA) 应用的网页项目，无需 iPhone 或虚拟机；首次进入需下载约 57MB 系统，若提示系统无法打开，划掉后台重进即可。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "70_2",
+              "title": "DaedalOS",
+              "href": "https://dustinbrett.com",
+              "description": "在线DaedalOS系统（可解压缩包转格式）",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "70_3",
+              "title": "Virtual x86",
+              "href": "https://copy.sh/v86/",
+              "description": "在浏览器中运行KolibriOS、Linux或Windows 98",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "70_4",
+              "title": "wasmdroid",
+              "href": "https://wasmdroid.dev",
+              "description": "在电脑浏览器里直接运行 Android 17（LineageOS 24）的网页项目，底层 unkernel 把真 Linux 内核编译成 WebAssembly，免装模拟器、非云手机；拖入 arm64 APK 即可安装，桌面 Chrome/Edge 或安卓 Chrome 可试，首次约需下载 620MB，机内暂无网络与 Google 服务、刷新后所装应用不保留。",
               "icon": "",
               "enabled": true
             }
