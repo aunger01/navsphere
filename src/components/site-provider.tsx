@@ -42,7 +42,7 @@ export function SiteProvider({ children }: { children: React.ReactNode }) {
           },
           appearance: {
             logo: '/logo.png',
-            favicon: '/favicon.ico',
+            favicon: '/assets/images/favicon-light-32.png',
             theme: 'system'
           },
           navigation: {

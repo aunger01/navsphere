@@ -42,6 +42,24 @@
 同时清理了为「隐藏 g1」而写的死代码：`SHOW_FAVORITES_SECTION` 常量、`filter(c => c.id !== 'g1')`、`SECTION_META.g1`。
 
 
+### 1.2 站点图标（favicon）与 logo 统一
+
+改版前标签页图标是**旧品牌色（黄）+ 深灰方块底**，与青绿系 logo 不是一套；且 `layout.tsx` 指向的 `/favicon.ico` 文件并不存在，`/submit`、`/auth/signin` 的图标实测 **404**。
+
+现改为**直接沿用 logo 图形**（A + 放大镜，透明底、原渐变、原粉点，不加底板不改造型），并利用 logo 本身的深浅两版做主题自适应：
+
+| 文件 | 用途 |
+|---|---|
+| `public/assets/images/favicon-light-{16,32,48,64,180,512}.png` | 浅色主题（深橄榄绿版 logo） |
+| `public/assets/images/favicon-dark-{16,32,48,64,180,512}.png` | 深色主题（柠檬绿版 logo） |
+| `public/assets/images/apple-touch-icon.png` | iOS 主屏 180px（米白底，iOS 不吃透明底） |
+| `public/favicon.ico` | 多尺寸（16/32/48）打包，兜底旧浏览器 / 直连访问 |
+| `src/lib/favicons.ts` | 统一生成 `icons` 元数据：浅色 + 深色两条 `media` 记录 + ico + apple |
+
+`layout.tsx` / `page.tsx` / `videos/page.tsx` / `videos/player/page.tsx` / `admin/layout.tsx` 全部改走 `buildFavicons()`；`site.json` 的 `appearance.favicon` 指向浅色版，后台仍可替换（深色版固定走 `favicon-dark-32.png`）。
+
+> 图标缓存很顽固：换完后普通刷新往往仍是旧图，需强刷（Ctrl+F5）或清站点数据。这是浏览器行为，不是部署问题。
+
 ## 2. 行为边界
 
 - `Container` 的 `fluid` 默认关闭，`/submit`、`/videos`、`/videos/player` 布局不变。
@@ -82,3 +100,9 @@ git revert <this-commit>
 ## 6. 过程稿
 
 同目录下 `2026-12-11-*.md` 为本次改版的分批实施草稿与评估记录，正文中的「未提交 / 待审阅」为当时状态，最终以本文件为准。
+
+### 图标相关验证（追加）
+
+- `/`、`/videos`、`/submit` 三页 head 均输出 4 条 icon 记录：`shortcut icon(/favicon.ico)`、`icon(light, media=light)`、`icon(dark, media=dark)`、`icon(/favicon.ico, sizes=any)`，外加 `apple-touch-icon`。
+- 静态资源全部 200：`/favicon.ico`（3674B，原 404）、`favicon-light-32.png`（1137B）、`favicon-dark-32.png`（1156B）、`apple-touch-icon.png`（9741B）。
+- 16px 在浅/深标签栏模拟下均可辨出 A 字形轮廓。

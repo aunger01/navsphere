@@ -4,6 +4,7 @@ import { ThemeProvider } from "@/components/theme-provider"
 import { Toaster } from "@/components/ui/toaster"
 import { ThemeToggle } from '@/components/theme-toggle'
 import { Providers } from '@/components/providers'
+import { buildFavicons } from '@/lib/favicons'
 import type { Metadata } from 'next'
 import Script from 'next/script'
 import { Inter } from 'next/font/google'
@@ -20,9 +21,7 @@ export const metadata: Metadata = {
     template: '%s - NavSphere'
   },
   description: 'A modern navigation platform',
-  icons: {
-    icon: '/favicon.ico'
-  }
+  icons: buildFavicons('/assets/images/favicon-light-32.png')
 }
 
 export default function RootLayout({

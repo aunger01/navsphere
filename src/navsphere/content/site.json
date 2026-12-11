@@ -7,7 +7,7 @@
   "appearance": {
     "logo": "/assets/images/alogo-index-light.png",
     "logoDark": "/assets/images/alogo-index-dark.png",
-    "favicon": "/assets/images/favicon.png",
+    "favicon": "/assets/images/favicon-light-32.png",
     "theme": "system"
   },
   "navigation": {

@@ -7,6 +7,7 @@ import navigationData from '@/navsphere/content/navigation.json'
 import siteDataRaw from '@/navsphere/content/site.json'
 
 import { getProcessedData } from '@/lib/data-loader'
+import { buildFavicons } from '@/lib/favicons'
 
 function getData() {
   return getProcessedData(navigationData, siteDataRaw)
@@ -19,9 +20,7 @@ export function generateMetadata(): Metadata {
     title: siteData.basic.title,
     description: siteData.basic.description,
     keywords: siteData.basic.keywords,
-    icons: {
-      icon: siteData.appearance.favicon,
-    },
+    icons: buildFavicons(siteData.appearance.favicon),
   }
 }
 

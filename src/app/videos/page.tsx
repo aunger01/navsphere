@@ -5,6 +5,7 @@ import { Container } from '@/components/ui/container'
 import videosData from '@/navsphere/content/videos.json'
 import siteDataRaw from '@/navsphere/content/site.json'
 import { getProcessedData } from '@/lib/data-loader'
+import { buildFavicons } from '@/lib/favicons'
 
 function getData() {
     return getProcessedData(videosData, siteDataRaw)
@@ -17,9 +18,7 @@ export function generateMetadata(): Metadata {
         title: `Videos - ${siteData.basic.title}`,
         description: 'Video Navigation',
         keywords: 'Bilibili, YouTube, Videos',
-        icons: {
-            icon: siteData.appearance.favicon,
-        },
+        icons: buildFavicons(siteData.appearance.favicon),
     }
 }
 

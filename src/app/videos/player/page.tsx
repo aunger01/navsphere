@@ -3,6 +3,7 @@ import { Metadata } from 'next/types'
 import videosData from '@/navsphere/content/videos.json'
 import siteDataRaw from '@/navsphere/content/site.json'
 import { getProcessedData } from '@/lib/data-loader'
+import { buildFavicons } from '@/lib/favicons'
 
 function getData() {
     return getProcessedData(videosData, siteDataRaw)
@@ -15,9 +16,7 @@ export function generateMetadata(): Metadata {
         title: `视频播放器 - ${siteData.basic.title}`,
         description: '视频播放中心',
         keywords: 'Bilibili, YouTube, Videos, Player',
-        icons: {
-            icon: siteData.appearance.favicon,
-        },
+        icons: buildFavicons(siteData.appearance.favicon),
     }
 }
 
