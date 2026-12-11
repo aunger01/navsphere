@@ -291,7 +291,7 @@ export function NavigationContent({ navigationData, siteData }: NavigationConten
             <section className="hero">
               <div>
                 <div className="hero-eyebrow">Curated by Aunger / 2026</div>
-                <h1 className="hero-title">把好用的，<br />留在<span>手边</span>。</h1>
+                <h1 className="hero-title">千挑万选，<br />只留<span>好站</span>。</h1>
                 <p className="hero-copy">安杰的私人好站集合。AI、开发、设计、效率与资源，人工筛选、持续维护，让每一次出发都少绕一点路。</p>
                 <div className="hero-chips">
                   {HERO_SHORTCUTS.map((s) =>
