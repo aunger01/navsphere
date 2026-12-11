@@ -5,7 +5,7 @@ import Image from 'next/image'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/registry/new-york/ui/card'
 import { Icons } from '@/components/icons'
 import type { NavigationSubItem } from '@/types/navigation'
-import { SiteFavicon } from '@/components/site-favicon'
+import { LetterAvatar } from '@/components/letter-avatar'
 import type { SiteConfig } from '@/types/site'
 import {
   Tooltip,
@@ -42,27 +42,25 @@ export function NavigationCard({ item, siteConfig }: NavigationCardProps) {
     <TooltipProvider>
       <Tooltip>
         <TooltipTrigger asChild>
-          <Card className="overflow-hidden rounded-xl border border-border/60 bg-muted/30 shadow-none transition-all duration-300 ease-in-out transform hover:-translate-y-1 hover:shadow-md dark:border-border dark:bg-secondary/60 dark:shadow-sm">
+          <Card className="site-card overflow-hidden transition-all duration-300 ease-in-out transform hover:-translate-y-1 hover:shadow-lg">
             {isAnchor ? (
               <a
                 href={item.href}
                 onClick={handleAnchorClick}
                 className="block h-full"
               >
-                <CardHeader>
+                <CardHeader className="site-card-head">
                   <div className="flex items-start gap-2 sm:gap-4">
-                    <div className="flex-shrink-0 w-8 h-8 sm:w-11 sm:h-11">
-                      <SiteFavicon
-                        title={item.title}
-                        icon={item.icon}
-                        useDefaultIcon={item.useDefaultIcon}
-                        className="w-full h-full object-contain"
-                      />
+                    <div className="site-icon flex-shrink-0 w-8 h-8 sm:w-11 sm:h-11">
+                      <LetterAvatar title={item.title} className="w-full h-full" />
                     </div>
-                    <div className="space-y-0.5 sm:space-y-1">
-                      <CardTitle className="text-sm sm:text-base">{item.title}</CardTitle>
+                    <div className="min-w-0 flex-1 space-y-0.5 sm:space-y-1">
+                      <CardTitle className="site-title flex items-center gap-1 text-sm sm:text-base">
+                        <span className="min-w-0 truncate">{item.title}</span>
+                        {!isAnchor && <span className="site-ext" aria-hidden="true">↗</span>}
+                      </CardTitle>
                       {item.description && (
-                        <CardDescription className="text-xs sm:text-sm line-clamp-1">
+                        <CardDescription className="site-desc text-xs sm:text-sm line-clamp-1">
                           {item.description}
                         </CardDescription>
                       )}
@@ -77,20 +75,18 @@ export function NavigationCard({ item, siteConfig }: NavigationCardProps) {
                 rel="noopener noreferrer"
                 className="block h-full"
               >
-                <CardHeader>
+                <CardHeader className="site-card-head">
                   <div className="flex items-start gap-2 sm:gap-4">
-                    <div className="flex-shrink-0 w-8 h-8 sm:w-11 sm:h-11">
-                      <SiteFavicon
-                        title={item.title}
-                        icon={item.icon}
-                        useDefaultIcon={item.useDefaultIcon}
-                        className="w-full h-full object-contain"
-                      />
+                    <div className="site-icon flex-shrink-0 w-8 h-8 sm:w-11 sm:h-11">
+                      <LetterAvatar title={item.title} className="w-full h-full" />
                     </div>
-                    <div className="space-y-0.5 sm:space-y-1">
-                      <CardTitle className="text-sm sm:text-base">{item.title}</CardTitle>
+                    <div className="min-w-0 flex-1 space-y-0.5 sm:space-y-1">
+                      <CardTitle className="site-title flex items-center gap-1 text-sm sm:text-base">
+                        <span className="min-w-0 truncate">{item.title}</span>
+                        {!isAnchor && <span className="site-ext" aria-hidden="true">↗</span>}
+                      </CardTitle>
                       {item.description && (
-                        <CardDescription className="text-xs sm:text-sm line-clamp-1">
+                        <CardDescription className="site-desc text-xs sm:text-sm line-clamp-1">
                           {item.description}
                         </CardDescription>
                       )}

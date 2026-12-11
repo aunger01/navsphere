@@ -6,6 +6,8 @@ export interface SiteConfig {
   }
   appearance: {
     logo: string
+    /** 深色模式专用 logo（可选）；未配置时回落到 logo */
+    logoDark?: string
     favicon: string
     theme: 'light' | 'dark' | 'system'
   }
@@ -22,6 +24,8 @@ export interface SiteInfo {
   }
   appearance: {
     logo: string
+    /** 深色模式专用 logo（可选）；未配置时回落到 logo */
+    logoDark?: string
     favicon: string
     theme: string
   }

@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { usePathname } from 'next/navigation'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -16,12 +16,52 @@ interface SidebarProps extends React.HTMLAttributes<HTMLDivElement> {
   navigationData: NavigationData
   siteInfo: SiteConfig
   onClose?: () => void
+  /** 桌面端折叠为图标轨（仅改展示，不影响跳转/展开等原有交互） */
+  collapsed?: boolean
+  /**
+   * 首页「情报台」装饰层：编号 / 计数 / 底部署名 / 双 logo / 折叠图标轨。
+   * 默认 false —— /videos 等其它页面复用本组件时保持原有外观与行为。
+   */
+  decorated?: boolean
 }
 
-export function Sidebar({ className, navigationData, siteInfo, onClose }: SidebarProps) {
+export function Sidebar({ className, navigationData, siteInfo, onClose, collapsed = false, decorated = false }: SidebarProps) {
   const pathname = usePathname()
 
+  // 当前高亮分类：滚动时由 IntersectionObserver 驱动（仅展示态，不改任何交互/数据）
+  const [activeId, setActiveId] = useState<string>(navigationData.navigationItems[0]?.id ?? '')
 
+  useEffect(() => {
+    if (!decorated) return
+    const sections = navigationData.navigationItems
+      .map(c => document.getElementById(c.id))
+      .filter((el): el is HTMLElement => !!el)
+    if (sections.length === 0) return
+    const observer = new IntersectionObserver(
+      (entries) => {
+        // 取当前最靠近视口顶部、且正在视口内的分类作为高亮项
+        const visible = entries
+          .filter(e => e.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)
+        if (visible[0]) setActiveId(visible[0].target.id)
+      },
+      { rootMargin: '-72px 0px -65% 0px', threshold: 0 }
+    )
+    sections.forEach(s => observer.observe(s))
+    return () => observer.disconnect()
+  }, [navigationData.navigationItems, decorated])
+
+  // 当前分类计数 helper：一级 items + 所有子分类 items（与 Hero/分类标题口径一致）
+  const countOf = (category: NavigationData['navigationItems'][number]) =>
+    (category.items?.length ?? 0) +
+    (category.subCategories?.reduce((sum, sub) => sum + (sub.items?.length ?? 0), 0) ?? 0)
+
+  const totalCount = navigationData.navigationItems.reduce((sum, c) => sum + countOf(c), 0)
+
+  // 「常用推荐」入口已迁到 Hero 快捷胶囊，侧栏不再单列（避免点了没有对应区块）
+  const visibleCategories = navigationData.navigationItems.filter((c) => c.id !== 'g1')
+  // 非首页（如 /videos）保持原有分类全量与顺序
+  const shownCategories = decorated ? visibleCategories : navigationData.navigationItems
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id)
@@ -78,10 +118,34 @@ export function Sidebar({ className, navigationData, siteInfo, onClose }: Sideba
   }
 
   return (
-    <div className={cn("w-64 bg-card/60 border-r border-border/60 shadow-md", className)}>
-      <div className="flex h-14 items-center px-4">
-        <Link href="/" className="flex items-center gap-2 font-semibold">
-          {siteInfo.appearance.logo ? (
+    <div
+      className={cn(
+        decorated ? "nav-sidebar w-[248px] bg-background" : "w-64 bg-card/60 border-r border-border/60 shadow-md",
+        decorated && collapsed && "is-collapsed",
+        className
+      )}
+    >
+      <div className={cn(decorated ? "nav-brand flex h-16 items-center px-4" : "flex h-14 items-center px-4")}>
+        <Link href="/" className="flex min-w-0 items-center gap-2 font-semibold">
+          {decorated ? (
+            <span className="nav-brand-mark">
+              {siteInfo.appearance.logo ? (
+                <span
+                  className="nav-brand-logo"
+                  role="img"
+                  aria-label={siteInfo.basic.title}
+                  style={
+                    {
+                      '--logo-light': `url("${siteInfo.appearance.logo}")`,
+                      '--logo-dark': `url("${siteInfo.appearance.logoDark || siteInfo.appearance.logo}")`,
+                    } as React.CSSProperties
+                  }
+                />
+              ) : (
+                <LucideIcons.Globe className="h-6 w-6" />
+              )}
+            </span>
+          ) : siteInfo.appearance.logo ? (
             <Image
               src={siteInfo.appearance.logo}
               alt={siteInfo.basic.title}
@@ -92,7 +156,14 @@ export function Sidebar({ className, navigationData, siteInfo, onClose }: Sideba
           ) : (
             <LucideIcons.Globe className="h-6 w-6" />
           )}
-          <span>{siteInfo.basic.title}</span>
+          {decorated ? (
+            <span className="nav-brand-text">
+              <span className="nav-brand-name">{siteInfo.basic.title}</span>
+              <span className="nav-brand-sub">Aunger Index</span>
+            </span>
+          ) : (
+            <span>{siteInfo.basic.title}</span>
+          )}
         </Link>
 
         {/* 移动模式下的关闭按钮 */}
@@ -109,25 +180,51 @@ export function Sidebar({ className, navigationData, siteInfo, onClose }: Sideba
         )}
       </div>
 
-      <ScrollArea className="h-[calc(100vh-3.5rem)] px-3 py-2">
-        <div className="space-y-1">
-          {navigationData.navigationItems.map((category) => (
-            <div key={category.id} className="py-2">
-              <div className="flex items-center">
+      <ScrollArea className={cn(
+        "px-3 py-2",
+        decorated ? "nav-scroll h-[calc(100vh-4rem)]" : "h-[calc(100vh-3.5rem)]"
+      )}>
+        {decorated && <div className="nav-label px-2.5 pb-2 pt-1">COLLECTIONS / 分类</div>}
+        <div className={cn(decorated && "nav-list", "space-y-1")}>
+          {shownCategories.map((category, index) => (
+            <div key={category.id} className={cn(decorated ? "py-0.5" : "py-2")}>
+              <div
+                className={cn(
+                  "flex items-center",
+                  decorated && "nav-item rounded-lg border border-transparent transition-colors",
+                  decorated && activeId === category.id && "nav-item-active"
+                )}
+              >
                 <Button
                   variant="ghost"
-                  className="flex-1 justify-start gap-2 font-medium text-muted-foreground hover:text-foreground cursor-pointer"
+                  className={cn(
+                    "flex-1 justify-start font-medium text-muted-foreground hover:text-foreground cursor-pointer",
+                    decorated ? "nav-item-btn gap-2.5" : "gap-2"
+                  )}
                   onClick={() => handleCategoryClick(category.id)}
+                  title={decorated ? category.title : undefined}
+                  aria-label={decorated ? category.title : undefined}
                 >
-                  {renderIcon(category.icon)}
-                  <span>{category.title}</span>
+                  {decorated ? (
+                    <>
+                      <span className="nav-num">{String(index + 1).padStart(2, '0')}</span>
+                      <span className="nav-item-icon">{renderIcon(category.icon)}</span>
+                      <span className="nav-item-title">{category.title}</span>
+                      <span className="nav-count">{String(countOf(category)).padStart(2, '0')}</span>
+                    </>
+                  ) : (
+                    <>
+                      {renderIcon(category.icon)}
+                      <span>{category.title}</span>
+                    </>
+                  )}
                 </Button>
 
                 {category.subCategories && category.subCategories.length > 0 && (
                   <Button
                     variant="ghost"
                     size="sm"
-                    className="px-2 hover:bg-transparent cursor-pointer"
+                    className={cn("px-2 hover:bg-transparent cursor-pointer", decorated && "nav-item-chevron")}
                     onClick={() => toggleCategory(category.id)}
                   >
                     {expandedCategories[category.id] ? (
@@ -167,6 +264,12 @@ export function Sidebar({ className, navigationData, siteInfo, onClose }: Sideba
           ))}
         </div>
       </ScrollArea>
+
+      {decorated && (
+        <div className="nav-foot">
+          <p><strong>人工精选 · 持续更新</strong><br />{visibleCategories.length} 个分类 / {totalCount} 个站点</p>
+        </div>
+      )}
     </div>
   )
 }

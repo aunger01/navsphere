@@ -103,7 +103,7 @@ export function SearchBar({ onSearch, searchResults, searchQuery, siteConfig }: 
           value={searchQuery}
           onChange={(e) => handleInputChange(e.target.value)}
           onFocus={() => setIsFocused(true)}
-          className="pl-10 pr-20 h-10 rounded-lg border shadow-sm"
+          className="cmd-search pl-10 pr-20 h-10 rounded-lg border shadow-sm"
         />
         <div className="absolute right-2 top-1/2 transform -translate-y-1/2 flex items-center gap-1">
           {searchQuery && (
@@ -116,7 +116,7 @@ export function SearchBar({ onSearch, searchResults, searchQuery, siteConfig }: 
               <X className="h-3 w-3" />
             </Button>
           )}
-          <kbd className="hidden h-5 select-none items-center gap-1 rounded border bg-muted px-1.5 font-mono text-xs text-muted-foreground opacity-100 sm:flex">
+          <kbd className="cmd-kbd hidden h-5 select-none items-center gap-1 rounded border bg-muted px-1.5 font-mono text-xs text-muted-foreground opacity-100 sm:flex">
             <span className="text-xs">⌘</span>K
           </kbd>
         </div>

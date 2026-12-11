@@ -5,7 +5,8 @@
     "keywords": "安杰导航,网址导航,AI工具导航,效率工具,资源导航,办公设计资源,开发工具,网盘资源,软件下载"
   },
   "appearance": {
-    "logo": "/assets/images/alogo.png",
+    "logo": "/assets/images/alogo-index-light.png",
+    "logoDark": "/assets/images/alogo-index-dark.png",
     "favicon": "/assets/images/favicon.png",
     "theme": "system"
   },

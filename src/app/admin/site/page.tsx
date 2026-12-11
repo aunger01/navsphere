@@ -41,6 +41,14 @@ const formSchema = z.object({
     logo: z.string().regex(/^(https?:\/\/|\/)\S+$/i, {
       message: "请输入有效的URL地址或相对路径",
     }),
+    // 深色模式专用 logo（可选）：留空则沿用 logo。
+    // 必须声明在 schema 内，否则 zod 会把该字段 strip 掉，保存后 site.json 丢失 logoDark。
+    logoDark: z.union([
+      z.literal(''),
+      z.string().regex(/^(https?:\/\/|\/)\S+$/i, {
+        message: "请输入有效的URL地址或相对路径",
+      }),
+    ]).optional(),
     favicon: z.string().regex(/^(https?:\/\/|\/)\S+$/i, {
       message: "请输入有效的URL地址或相对路径",
     }),
@@ -63,6 +71,7 @@ export default function SiteSettings() {
       },
       appearance: {
         logo: "",
+        logoDark: "",
         favicon: "",
         theme: "system",
       },
@@ -77,7 +86,14 @@ export default function SiteSettings() {
       const siteConfigService = new SiteConfigService();
       const config = await siteConfigService.getSiteConfig();
       if (config) {
-        form.reset(config);
+        // 旧数据可能没有 logoDark：补空串，避免输入框从受控变非受控
+        form.reset({
+          ...config,
+          appearance: {
+            ...config.appearance,
+            logoDark: config.appearance?.logoDark ?? '',
+          },
+        });
       }
     }
     loadConfig()
@@ -212,6 +228,22 @@ export default function SiteSettings() {
                           </FormControl>
                           <FormDescription>
                             建议尺寸: 160x64px
+                          </FormDescription>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                    <FormField
+                      control={form.control}
+                      name="appearance.logoDark"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>深色模式 Logo URL（可选）</FormLabel>
+                          <FormControl>
+                            <Input placeholder="留空则沿用上方 Logo" {...field} />
+                          </FormControl>
+                          <FormDescription>
+                            首页深色主题专用 Logo，建议与上方 Logo 同尺寸；留空则沿用上方 Logo
                           </FormDescription>
                           <FormMessage />
                         </FormItem>
