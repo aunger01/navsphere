@@ -1,9 +1,18 @@
 # 首页 UI 改版说明（Aunger Index · 私人情报台）
 
 - 日期：2026-12-11
-- 基线：`5eaf62e`（`main`）
-- 性质：**纯展示层改版**，不改数据读写链路、不改后台功能
+- 起点基线：`5eaf62e`（本地快照）；因远端被 force push 重写，最终基于 `origin/main`（`0eda13a`）**重放**改版补丁
+- 性质：**展示层为主**，另含一处数据层收敛（删 g1）与站点配置补充（`logoDark` / `favicon`）；全程未改数据读写链路、未改业务逻辑、未动登录投稿
 - 设计依据：[`mockup.html`](./mockup.html)（研究稿）
+
+### 本次提交清单（均已上线 main，CF Pages 构建成功）
+
+| 提交 | 内容 |
+|---|---|
+| `63f3dee` | 首页 UI 改版 Aunger Index（展示层，样式全部收敛 `.home-shell`；后台补 `logoDark` 字段防 zod strip 丢失） |
+| `b63ed01` | 数据层删 g1「常用推荐」（12/71/961 → 11/70/952，口径对齐） |
+| `fd1f78a` | Hero 标语 →「千挑万选，只留好站。」 |
+| `f9e6e08` | 深浅双 favicon 与 logo 同源 + 修复 `/favicon.ico` 404 |
 
 ## 1. 改了什么
 
@@ -22,7 +31,7 @@
 | 后台 | `src/app/admin/site/page.tsx` | 补 `logoDark` 字段与「深色模式 Logo URL（可选）」输入框 |
 | 资源 | `public/assets/images/alogo-index-light.png` / `alogo-index-dark.png` | 深浅两套 logo（同形状不同配色） |
 
-数据层 `src/navsphere/content/navigation.json` 同步为现网 `main` 版本：**12 类 / 71 子类 / 961 站**（本地旧快照 943 站，缺「工具聚合 → 仿真系统」等）。
+数据层 `src/navsphere/content/navigation.json` 先同步为现网 `main` 版本：**12 类 / 71 子类 / 961 站**（本地旧快照 943 站，缺「工具聚合 → 仿真系统」等），随后在 1.1 节删除 g1，最终为 **11 类 / 70 子类 / 952 站**。
 
 ### 1.1 数据层收敛：删除 g1「常用推荐」
 
@@ -87,11 +96,19 @@
 - 数据层：在 `origin/main`（同现网，961 站）基础上删除 g1，现 **11 类 / 70 子类 / 952 站**；本地 `python -m json.tool` 校验通过。
 - 首页实测：Hero `952 / 11 / 70`、分类标题编号 `01–11`、`.site-card` 952 张、无 `#g1` 锚点、控制台 0 报错。
 - 非首页作用域 CSS 泄漏扫描：0 条。
+- 标语改动后线上实测：`千挑万选， / 只留好站。`，高亮词「好站」，统计仍 `952 / 11 / 70`，控制台 0 报错。
+- 图标：`/`、`/videos`、`/submit` 三页 head 均输出 4 条 icon 记录 + `apple-touch-icon`；四个资源 URL 全 200（`/favicon.ico` 原 404 已修复）。
+- 线上部署：四次提交均可查 `CF Pages completed success`。
 
 ## 5. 回滚
 
+按提交粒度回滚（互不牵连，均已上线）：
+
 ```bash
-git revert <this-commit>
+git revert f9e6e08   # 图标：回退到旧黄 favicon（/favicon.ico 会重新 404）
+git revert fd1f78a   # 标语：回到「把好用的，留在手边。」
+git revert b63ed01   # 数据层：恢复 g1，回到 12 类 / 71 子类 / 961 站
+git revert 63f3dee   # 首页 UI 改版整体
 ```
 
 数据层如需回到改版前快照，可用 `_tmp/backup-navsphere-local-20261211-160442.json`（943 站旧版，仅本地留存，未入库）。
@@ -101,8 +118,4 @@ git revert <this-commit>
 
 同目录下 `2026-12-11-*.md` 为本次改版的分批实施草稿与评估记录，正文中的「未提交 / 待审阅」为当时状态，最终以本文件为准。
 
-### 图标相关验证（追加）
-
-- `/`、`/videos`、`/submit` 三页 head 均输出 4 条 icon 记录：`shortcut icon(/favicon.ico)`、`icon(light, media=light)`、`icon(dark, media=dark)`、`icon(/favicon.ico, sizes=any)`，外加 `apple-touch-icon`。
-- 静态资源全部 200：`/favicon.ico`（3674B，原 404）、`favicon-light-32.png`（1137B）、`favicon-dark-32.png`（1156B）、`apple-touch-icon.png`（9741B）。
-- 16px 在浅/深标签栏模拟下均可辨出 A 字形轮廓。
+图标 head 记录明细：`shortcut icon(/favicon.ico)`、`icon(light, media=light)`、`icon(dark, media=dark)`、`icon(/favicon.ico, sizes=any)`、`apple-touch-icon`。资源体积：`/favicon.ico` 3674B、`favicon-light-32.png` 1137B、`favicon-dark-32.png` 1156B、`apple-touch-icon.png` 9741B；16px 在浅/深标签栏下均可辨出 A 字形轮廓。
