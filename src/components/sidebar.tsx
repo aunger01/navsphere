@@ -58,8 +58,8 @@ export function Sidebar({ className, navigationData, siteInfo, onClose, collapse
 
   const totalCount = navigationData.navigationItems.reduce((sum, c) => sum + countOf(c), 0)
 
-  // 「常用推荐」入口已迁到 Hero 快捷胶囊，侧栏不再单列（避免点了没有对应区块）
-  const visibleCategories = navigationData.navigationItems.filter((c) => c.id !== 'g1')
+  // 侧栏分类（首页与其它页面同源；g1「常用推荐」已整类删除，入口由 Hero 胶囊承载）
+  const visibleCategories = navigationData.navigationItems
   // 非首页（如 /videos）保持原有分类全量与顺序
   const shownCategories = decorated ? visibleCategories : navigationData.navigationItems
 

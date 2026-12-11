@@ -22,7 +22,6 @@ interface NavigationContentProps {
 // 展示层文案（研究稿风格）：英文副标 + 右侧说明。
 // 仅用于一级标题排版，不写回 navigation.json，不改数据层、不影响其它页面。
 const SECTION_META: Record<string, { en: string; note: string }> = {
-  g1: { en: 'Featured Picks', note: '编辑精选，常用入口' },
   g2: { en: 'Artificial Intelligence', note: '模型、助手与 AI 工作流' },
   g3: { en: 'Navigation & Search', note: '快速抵达常用站点' },
   g4: { en: 'Media & Reading', note: '影视、阅读与声音' },
@@ -36,9 +35,10 @@ const SECTION_META: Record<string, { en: string; note: string }> = {
   g12: { en: 'Public Services', note: '查询与生活服务' },
 }
 
-// Hero 快捷入口（展示层）：以现网「常用推荐」的真实顺序为准，
+// Hero 快捷入口（展示层）：沿用原「常用推荐」的入口顺序，
 // 去掉「邮箱短信」「聚合网盘搜索」，在智能AI后面补「Agent Skills」，固定 8 位
 // （桌面单行、手机端 4+4）。锚点均取自现网真实子分类 id，不改数据层。
+// 注：原 g1「常用推荐」分类已整类删除（入口由本组胶囊 + 本周精选承载）。
 const HERO_SHORTCUTS: { label: string; href: string; external?: boolean }[] = [
   { label: '安杰主页', href: 'https://l1n2.com/', external: true },
   { label: '智能AI', href: '#64' },
@@ -49,9 +49,6 @@ const HERO_SHORTCUTS: { label: string; href: string; external?: boolean }[] = [
   { label: 'PDF编辑', href: '#24' },
   { label: '天气预报', href: 'https://weather.cma.cn/', external: true },
 ]
-
-// 「常用推荐」整块是否仍单独成区：默认 false（其入口已由上方 8 个胶囊承载）
-const SHOW_FAVORITES_SECTION = false
 
 export function NavigationContent({ navigationData, siteData }: NavigationContentProps) {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false)
@@ -357,10 +354,7 @@ export function NavigationContent({ navigationData, siteData }: NavigationConten
               </div>
             </section>
 
-            {(SHOW_FAVORITES_SECTION
-              ? navigationData.navigationItems
-              : navigationData.navigationItems.filter((c) => c.id !== 'g1')
-            ).map((category, index) => (
+            {navigationData.navigationItems.map((category, index) => (
               <section key={category.id} id={category.id} className="scroll-m-16">
                 <div className="space-y-4">
                   <div className="section-head">
