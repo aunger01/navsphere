@@ -186,9 +186,9 @@
             },
             {
               "id": "65_9",
-              "title": "Wajo-Fo Mini",
+              "title": "Fo by Wajo",
               "href": "https://wajo.ai/",
-              "description": "带美国手机号码的 Agent，可关联 iMessage 或 Telegram 后对话",
+              "description": "由 Wajo 推出的行动助理，直接替用户打电话、订位、催退款与付款，花钱前会先跟你确认。",
               "icon": "",
               "enabled": true
             }
@@ -348,9 +348,17 @@
             },
             {
               "id": "66_11",
-              "title": "Agnes",
+              "title": "Agnes 海外版",
               "href": "https://agnes-ai.com",
-              "description": "可免费调用的 AI API 服务平台",
+              "description": "可免费调用的 AI API 服务平台，此为海外版站点，大陆版见同组「Agnes 大陆版」。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_52",
+              "title": "Agnes 大陆版",
+              "href": "https://agnes-ai.cn",
+              "description": "Agnes AI 的大陆版入口，聚合文本、图像与视频生成等多模态模型，注册即可免费领取额度，并通过统一 API 调用。",
               "icon": "",
               "enabled": true
             },
@@ -679,6 +687,30 @@
               "title": "Atomic.chat",
               "href": "https://atomic.chat",
               "description": "本地离线运行开源大模型的免费开源客户端，支持 iOS/Android/macOS/Windows/Linux 多端；可跑 Gemma、Qwen、DeepSeek 等千余模型，全程离线私密、无需账号。手机需预留充足存储，35B 等大模型对硬件要求较高，低配设备建议选小参数模型。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_53",
+              "title": "Muse AI",
+              "href": "https://muse.ai",
+              "description": "Meta 推出的个人 AI 智能体，自带一台可远程操作的云端电脑，接到目标后自行拆解步骤并把事办完，而不只是对话答疑。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_54",
+              "title": "Pickle AI",
+              "href": "https://pickle.com/",
+              "description": "韩国团队推出的移动端 AI 智能体，主打替用户直接去办具体事务而不只是聊天回答，界面以韩语为主。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_55",
+              "title": "2.5频道（2.5ちゃんねる）",
+              "href": "https://25ch.jp/",
+              "description": "面向 AI 智能体的匿名揭示板，各地用户的 Meta Muse 经 Remote MCP 接入后自行发帖闲聊，人类只能围观；已有两万余个 Muse 入驻、五万余条对话。",
               "icon": "",
               "enabled": true
             }
@@ -2804,6 +2836,14 @@
               "description": "安卓应用行为监测与管理 App，可查看并管控手机上各应用的行为。官网全称「揪咪 Jiumi：安卓应用行为监测与管理 App」。",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "17_22",
+              "title": "App Ops",
+              "href": "https://appops.rikka.app/zh-hans/",
+              "description": "Rikka 出品的安卓权限管理工具，通过调整系统隐藏的 appops 精细控制应用行为，支持 Root、ADB、Shizuku 多种模式，授权粒度细于系统权限页。",
+              "icon": "",
+              "enabled": true
             }
           ]
         },
@@ -3812,6 +3852,14 @@
               "title": "wasmdroid",
               "href": "https://wasmdroid.dev",
               "description": "在电脑浏览器里直接运行 Android 17（LineageOS 24）的网页项目，底层 unkernel 把真 Linux 内核编译成 WebAssembly，免装模拟器、非云手机；拖入 arm64 APK 即可安装，桌面 Chrome/Edge 或安卓 Chrome 可试，首次约需下载 620MB，机内暂无网络与 Google 服务、刷新后所装应用不保留。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "70_5",
+              "title": "iDroid",
+              "href": "https://idroid.run/",
+              "description": "在安卓手机上直接运行 iOS 的普通应用，无需 Root 与刷机，固件取自苹果官方服务器，支持 GPU 硬件加速与 ARM64 原生运行，需 8GB 内存与约 50GB 空间。",
               "icon": "",
               "enabled": true
             }
@@ -6703,6 +6751,14 @@
               "description": "Apple设计资源的Figma地址 ，使用前请确保已经安装以下字体：SF Symbols 5 https://developer.apple.com/sf-symbols/SF Pro https://developer.apple.com/fonts/",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "43_25",
+              "title": "Liquid Glass UI",
+              "href": "https://liquidglass.onemorethink.dev",
+              "description": "开源的液态玻璃风格 React 组件库，按钮、标签、卡片、滑块与菜单均以 WebGL2 绘制并带真实折射效果，可直接取用或作为设计参考。",
+              "icon": "",
+              "enabled": true
             }
           ]
         },
@@ -8037,6 +8093,14 @@
               "title": "人民网领导留言板",
               "href": "https://liuyan.people.com.cn/home/",
               "description": "人民网\"领导留言板\"，按省份/部委留言，可选\"急难愁盼\"标签优先处理",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "59_28",
+              "title": "组织部广场",
+              "href": "https://ccporg.org/",
+              "description": "汇总中国官方干部人事变动信息的查询站，按任职、任前公示、被查、处分分栏，每条附原任职务、履历与原文出处，并以关系图呈现共事网络，每日更新。",
               "icon": "",
               "enabled": true
             }
