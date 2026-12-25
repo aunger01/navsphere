@@ -1785,6 +1785,15 @@
               "description": "基于真实统计数据的人生模拟网页游戏，无需注册即可随机生成角色，经历从出生到死亡的一生。",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "site_1798186150191_m4szevkq8",
+              "title": "约会风险模拟器 3.0 · 心动博弈",
+              "href": "https://byakko-the-kat.github.io/midnight-gamble/",
+              "description": "约会风险模拟器 3.0 · 心动博弈 | Survive 28 nights later in a midnight tactical intimacy & epidemiology survival game.",
+              "icon": "https://byakko-the-kat.github.io/data:image/svg+xml,%3Csvg xmlns=",
+              "useDefaultIcon": true,
+              "enabled": true
             }
           ]
         },
