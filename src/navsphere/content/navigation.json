@@ -1622,6 +1622,15 @@
               "id": "7_10",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "site_1798186199616_7t26mikph",
+              "title": "天使音乐 · Angel Music",
+              "href": "https://music.xilu.us",
+              "description": "天使音乐网页版：在浏览器中整理、收藏并播放你的音乐。",
+              "icon": "/assets/favicon_1798186174224.ico",
+              "useDefaultIcon": true,
+              "enabled": true
             }
           ]
         }
