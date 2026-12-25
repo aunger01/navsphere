@@ -8,6 +8,13 @@ export interface VideoConfigRaw {
   p?: number
 }
 
+// 多通道资源链接（下载合辑 / 文档文章等扩展）
+export interface ResourceLink {
+  ch?: string
+  url: string
+  code?: string
+}
+
 export interface NavigationSubItemRaw {
   id: string
   title: string
@@ -17,6 +24,10 @@ export interface NavigationSubItemRaw {
   useDefaultIcon?: boolean
   enabled: boolean
   videoConfig?: VideoConfigRaw
+  links?: ResourceLink[]
+  note?: string
+  cat?: string
+  detailText?: string
 }
 
 // Validated types (after processing)
@@ -29,6 +40,10 @@ export interface NavigationSubItem {
   useDefaultIcon?: boolean
   enabled: boolean
   videoConfig?: VideoConfig
+  links?: ResourceLink[]
+  note?: string
+  cat?: string
+  detailText?: string
 }
 
 export interface VideoConfig {

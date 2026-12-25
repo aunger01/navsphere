@@ -29,60 +29,3038 @@
             "cid": "35585262359",
             "p": 1
           }
+        },
+        {
+          "id": "1769595108871",
+          "title": "《沃尔特·施洛斯访谈资料集》  1985年：真材实料",
+          "href": "https://www.bilibili.com/video/BV1pM411i7a1/?spm_id_from=333.337.search-card.all.click",
+          "description": "读书分享：《沃尔特·施洛斯访谈资料集》 作者：不详",
+          "icon": "/assets/cover/cover_1769595135900.jpg",
+          "enabled": true,
+          "videoConfig": {
+            "type": "bilibili",
+            "bvid": "BV1pM411i7a1",
+            "aid": "523604377",
+            "cid": "986768320",
+            "p": 1
+          }
         }
       ],
       "subCategories": []
     },
     {
       "id": "1769594403680",
-      "title": "七年级",
+      "title": "教程视频",
       "icon": "PlayCircle",
       "description": "",
       "enabled": true,
-      "items": [],
-      "subCategories": [
+      "items": [
         {
-          "id": "61ed43d7-78f6-4eaa-881b-973c16a77f91",
-          "title": "语文",
-          "icon": "PlayCircle",
-          "description": "",
-          "enabled": true,
-          "items": [
-            {
-              "id": "1769595108871",
-              "title": "《沃尔特·施洛斯访谈资料集》  1985年：真材实料",
-              "href": "https://www.bilibili.com/video/BV1pM411i7a1/?spm_id_from=333.337.search-card.all.click",
-              "description": "读书分享：《沃尔特·施洛斯访谈资料集》 作者：不详",
-              "icon": "/assets/cover/cover_1769595135900.jpg",
-              "enabled": true,
-              "videoConfig": {
-                "type": "bilibili",
-                "bvid": "BV1pM411i7a1",
-                "aid": "523604377",
-                "cid": "986768320",
-                "p": 1
-              }
-            }
-          ]
+          "id": "1798189405056",
+          "title": "Claude Design做PPT",
+          "href": "https://www.bilibili.com/video/BV12HEz6KE4m/?spm_id_from=333.1387.homepage.video_card.click&vd_source=6dd8a7dce890c9f3727844c3d44e9060",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405057",
+          "title": "Duct-Tape /GPT image V2",
+          "href": "https://www.bilibili.com/video/BV1a1R1BDEB1/?spm_id_from=333.1387.homepage.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405058",
+          "title": "如何显著减少AI抽卡",
+          "href": "https://www.bilibili.com/video/BV1gsopB9ET1/?spm_id_from=333.1387.homepage.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405059",
+          "title": "Google Cloud Next 26 【现场活动】+【视频】",
+          "href": "https://www.douyin.com/video/7634170035669437738",
+          "description": "抖音",
+          "enabled": true
+        },
+        {
+          "id": "1798189405060",
+          "title": "Openclaw的安全风险",
+          "href": "https://www.douyin.com/video/7621126509763300643",
+          "description": "抖音",
+          "enabled": true
+        },
+        {
+          "id": "1798189405061",
+          "title": "消失的年俗-抖音春节",
+          "href": "https://www.douyin.com/video/7606912618569288986",
+          "description": "抖音",
+          "enabled": true
+        },
+        {
+          "id": "1798189405062",
+          "title": "Vidu主体库",
+          "href": "https://www.douyin.com/video/7600721240365600034",
+          "description": "抖音",
+          "enabled": true
+        },
+        {
+          "id": "1798189405063",
+          "title": "可灵APP动作控制",
+          "href": "https://www.xiaohongshu.com/explore/6969fb37000000002103f1e0?xsec_token=YBoZdBEKnCcfttG1kwcryPf7NSWgE3_RgwIiYg-BqSY9I%3D&xsec_source=pc_creatormng",
+          "description": "小红书",
+          "enabled": true
+        },
+        {
+          "id": "1798189405064",
+          "title": "海螺-AI前景-用这2类前景，去视频AI味儿，搞定电影感！",
+          "href": "https://www.douyin.com/video/7591781121260670243",
+          "description": "抖音",
+          "enabled": true
+        },
+        {
+          "id": "1798189405065",
+          "title": "lovart",
+          "href": "https://www.douyin.com/video/7594110636263525670",
+          "description": "抖音",
+          "enabled": true
+        },
+        {
+          "id": "1798189405066",
+          "title": "提示词不是越长越好",
+          "href": "https://www.douyin.com/video/7587225361230974260",
+          "description": "抖音",
+          "enabled": true
+        },
+        {
+          "id": "1798189405067",
+          "title": "豆包APP-vlog中应用",
+          "href": "https://www.douyin.com/video/7584114921781071144",
+          "description": "抖音",
+          "enabled": true
+        },
+        {
+          "id": "1798189405068",
+          "title": "如何避免AI视频的摆拍感",
+          "href": "https://www.douyin.com/video/7585740056904650036",
+          "description": "抖音",
+          "enabled": true
+        },
+        {
+          "id": "1798189405069",
+          "title": "海螺AI-表情管理",
+          "href": "https://www.bilibili.com/video/BV1ERqZBHEhW/?spm_id_from=333.1387.homepage.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405070",
+          "title": "即梦AI青导计划-狗王传说",
+          "href": "https://www.bilibili.com/video/BV1yj2vBHE5E/?spm_id_from=333.1387.homepage.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405071",
+          "title": "即梦AI青导计划-影视飓风",
+          "href": "https://www.bilibili.com/video/BV1eZU5BDEgw/?spm_id_from=333.1387.homepage.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405072",
+          "title": "AI分镜-Lovart",
+          "href": "https://www.bilibili.com/video/BV182CNBBEgJ/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405073",
+          "title": "Sora2尝鲜",
+          "href": "https://www.bilibili.com/video/BV1zk4Jz6EXT/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405074",
+          "title": "MiniMax语⾳",
+          "href": "https://www.bilibili.com/video/BV13hswzTEC5/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405075",
+          "title": "豆包Seedream4.0做PPT",
+          "href": "https://www.bilibili.com/video/BV1cc4hzMEny/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405076",
+          "title": "动态PPT 3.0&马年主题PPT",
+          "href": "https://www.bilibili.com/video/BV1Yo5D6TENc/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405077",
+          "title": "去除文章AI味",
+          "href": "https://www.bilibili.com/video/BV1kvB5BuEtH/?spm_id_from=333.1387.homepage.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405078",
+          "title": "稿定AI",
+          "href": "https://www.bilibili.com/video/BV15vptzkEKN/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405079",
+          "title": "豆包面试",
+          "href": "https://www.bilibili.com/video/BV19mp1z4EWS/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405080",
+          "title": "三招去除图片AI味儿",
+          "href": "https://www.bilibili.com/video/BV1xipMzgErS/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405081",
+          "title": "10分钟邪修AI，扫盲你看不懂的AI专业词汇",
+          "href": "https://www.bilibili.com/video/BV1tMHYzkEnY/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405082",
+          "title": "视频横向大评测",
+          "href": "https://www.bilibili.com/video/BV1qup7zSEBP/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405083",
+          "title": "runway",
+          "href": "https://www.bilibili.com/video/BV1NaYmzkEFo/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405084",
+          "title": "开学第一课",
+          "href": "https://www.bilibili.com/video/BV1wkaCzxE7v/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405085",
+          "title": "【3步搞定】丑PPT有救了！AI一键3D化效果碾压99%同事",
+          "href": "https://www.bilibili.com/video/BV1atg3zFE9L/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405086",
+          "title": "测评Lovart",
+          "href": "https://www.bilibili.com/video/BV1Z9M7zUEzq/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405087",
+          "title": "GPT4o生成图表",
+          "href": "https://www.bilibili.com/video/BV1HkG9zqEhp/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405088",
+          "title": "AI做PPT1",
+          "href": "https://www.bilibili.com/video/BV1HMXWYgE5E/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405089",
+          "title": "deepseek",
+          "href": "https://www.bilibili.com/video/BV1YcRGYAE1j/?spm_id_from=333.1387.upload.video_card.click",
+          "description": "B站",
+          "enabled": true
+        },
+        {
+          "id": "1798189405090",
+          "title": "千问APP-快乐小马模型",
+          "href": "https://www.xiaohongshu.com/explore/6a142c76000000003700d3a4?xsec_token=YBxFzCePHz93vIbrS41-gn_KbER3LgwdJpZ9184y3JMgI%3D&xsec_source=pc_creatormng",
+          "description": "小红书",
+          "enabled": true
         }
-      ]
+      ],
+      "subCategories": []
     },
     {
       "id": "1769594423824",
-      "title": "八年级",
+      "title": "教程文档",
       "icon": "PlayCircle",
       "description": "",
       "enabled": true,
-      "items": [],
+      "items": [
+        {
+          "id": "1798189405091",
+          "title": "【AI教程】Claude design 实现可交互可编辑PPT",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/IouWw3ihmihAsXkNILdc6DZ2nhc",
+          "description": "关联视频：Claude Design做PPT",
+          "enabled": true
+        },
+        {
+          "id": "1798189405092",
+          "title": "【AI生图 NEW!】Chatgpt Image 2-案例库",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/UraUwNhEyiOWxpkfWR7cwn4MnMc",
+          "description": "关联视频：Duct-Tape /GPT image V2",
+          "enabled": true
+        },
+        {
+          "id": "1798189405093",
+          "title": "【AI漫剧】换个思路上手AI漫剧-主体库功能",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/AP4VwmSbxiaUK1kGBSwcW57Xnoc",
+          "description": "关联视频：Vidu主体库",
+          "enabled": true
+        },
+        {
+          "id": "1798189405094",
+          "title": "【AI动作迁移】实用教程及案例",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/CiwDwWZ0hizssckXBfxczR6bnGg",
+          "description": "关联视频：可灵APP动作控制",
+          "enabled": true
+        },
+        {
+          "id": "1798189405095",
+          "title": "【AI视频】用AI前景搞定视频大片感",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/KkQUwhEasiWvryktGzmcTtDknE4",
+          "description": "关联视频：海螺-AI前景-用这2类前景，去视频AI味儿，搞定电影感！",
+          "enabled": true
+        },
+        {
+          "id": "1798189405096",
+          "title": "【AI视频】1张图1部动画片，AI做动画的3步流程揭秘",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/KTbCwdce3iL0TNkCNhsce4QUnFg",
+          "description": "关联视频：lovart",
+          "enabled": true
+        },
+        {
+          "id": "1798189405097",
+          "title": "【AI提示词】不是越长越好",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/Mpy3wdFNPiwDekkczp6cGohOnwh",
+          "description": "关联视频：提示词不是越长越好",
+          "enabled": true
+        },
+        {
+          "id": "1798189405098",
+          "title": "【AI视频】素材不够，AI来凑，3招拯救你的片子",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/XYIWwfGGjiHJPvkloBMcXdAunRV",
+          "description": "关联视频：豆包APP-vlog中应用",
+          "enabled": true
+        },
+        {
+          "id": "1798189405099",
+          "title": "【AI视频】如何去除“摆拍感”？",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/FEKtwrn1sivPU9krGL8c9FKpnMg",
+          "description": "关联视频：如何避免AI视频的摆拍感",
+          "enabled": true
+        },
+        {
+          "id": "1798189405100",
+          "title": "【AI视频】3招教会你，原来AI的情绪是这么表达的！",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/H61SwTdgjiBnnZkTEMockrUPndc",
+          "description": "关联视频：海螺AI-表情管理",
+          "enabled": true
+        },
+        {
+          "id": "1798189405101",
+          "title": "【AI视频】用分镜搞定“影视感”",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/EwGlwWKkziBe37kbzJVcBSfQnDh",
+          "description": "关联视频：AI分镜-Lovart",
+          "enabled": true
+        },
+        {
+          "id": "1798189405102",
+          "title": "【AI生音频】提示词公式+提示词库",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/SxWkwdXq5iP8ajkeq0ucYZPvnAh",
+          "description": "关联视频：MiniMax语⾳",
+          "enabled": true
+        },
+        {
+          "id": "1798189405103",
+          "title": "【AI做PPT 2.0】3 招搞定高级大片感PPT🔥",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/HDQbwQGkCiW6O9kGMQQcdcUMnme",
+          "description": "关联视频：豆包Seedream4.0做PPT",
+          "enabled": true
+        },
+        {
+          "id": "1798189405104",
+          "title": "【AI做PPT 3.0】2 招搞定动态PPT封面🔥",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/RgzVwAMJnidwGckSTRpcZgxCnGc",
+          "description": "关联视频：动态PPT 3.0&马年主题PPT",
+          "enabled": true
+        },
+        {
+          "id": "1798189405105",
+          "title": "【AI写作】4招去除写作AI味儿",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/SIXJw0q7nihzEDkOPnFckkXYnF8",
+          "description": "关联视频：去除文章AI味",
+          "enabled": true
+        },
+        {
+          "id": "1798189405106",
+          "title": "【稿定AI】案例提示词分享",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/VtiVw2IA0ialKUkvH6dcOgH9nlf",
+          "description": "关联视频：稿定AI",
+          "enabled": true
+        },
+        {
+          "id": "1798189405107",
+          "title": "【AI模拟面试】4个技巧助你轻松拿下offer",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/Tjnrwb4C4iO6w6kpfCbciyUTnEg",
+          "description": "关联视频：豆包面试",
+          "enabled": true
+        },
+        {
+          "id": "1798189405108",
+          "title": "【AI生图】三招去除图片的AI味儿",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/M8vdwUJw0itUvik1sYbcKlXjn1e",
+          "description": "关联视频：三招去除图片AI味儿",
+          "enabled": true
+        },
+        {
+          "id": "1798189405109",
+          "title": "【AI提效】如何100%利用AI提高学习效率",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/Ebeqwe2r4iPGBxktCfmcLxeonFh",
+          "description": "关联视频：开学第一课",
+          "enabled": true
+        },
+        {
+          "id": "1798189405110",
+          "title": "【速读】GPT-4o还能做什么?-职场图表篇",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/ZHUEwlH9EiqscUkPNTCc7gxlnPb",
+          "description": "关联视频：【3步搞定】丑PPT有救了！AI一键3D化效果碾压99%同事",
+          "enabled": true
+        },
+        {
+          "id": "1798189405111",
+          "title": "Lovart创作案例（50个）-人人都是设计师",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/HCqwwudYFisftqkCIf0ccPdsnfh",
+          "description": "关联视频：测评Lovart",
+          "enabled": true
+        },
+        {
+          "id": "1798189405112",
+          "title": "【速读】GPT-4o还能做什么?-职场图表篇",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/ZHUEwlH9EiqscUkPNTCc7gxlnPb",
+          "description": "关联视频：GPT4o生成图表",
+          "enabled": true
+        },
+        {
+          "id": "1798189405113",
+          "title": "【速读】Deepseek做出全网最好看的PPT-速读",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/H7rFwb8v6i3KB4kcVcBcm3bNn8d",
+          "description": "关联视频：AI做PPT1",
+          "enabled": true
+        },
+        {
+          "id": "1798189405114",
+          "title": "【速读】Deepseek做出全网最好看的PPT-速读",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/H7rFwb8v6i3KB4kcVcBcm3bNn8d",
+          "description": "关联视频：deepseek",
+          "enabled": true
+        },
+        {
+          "id": "1798189405115",
+          "title": "【AI视频】去假指南，4招搞定影视感✨",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/UWHjwdbaCiy4Y6kufsVcA3aFnmg",
+          "description": "关联视频：千问APP-快乐小马模型",
+          "enabled": true
+        },
+        {
+          "id": "1798189405116",
+          "title": "【AI教程】Claude Fable 5 测评🔥",
+          "href": "https://vupyskvyxk.feishu.cn/wiki/PkKVwFoX1iSDSNkUVdYcvBfwnMe",
+          "description": "关联视频：Claude Fable 5",
+          "enabled": true
+        }
+      ],
       "subCategories": []
     },
     {
       "id": "1769594436386",
-      "title": "九年级",
+      "title": "下载合辑",
       "icon": "PlayCircle",
       "description": "",
       "enabled": true,
-      "items": [],
+      "items": [
+        {
+          "id": "1798189405117",
+          "title": "抖音下载器",
+          "href": "https://pan.xunlei.com/s/VOfNwwP6_R1yR02sdYYSuf9wA1?pwd=6kr7#",
+          "description": "[下载网络] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOfNwwP6_R1yR02sdYYSuf9wA1?pwd=6kr7#",
+              "code": "6kr7"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1AWJfIiFHdCo5olQnQPYA3g?pwd=9999",
+              "code": "9999"
+            }
+          ]
+        },
+        {
+          "id": "1798189405118",
+          "title": "Z-Image",
+          "href": "https://pan.baidu.com/s/1KJXt10VO06WUCTTbgoaxLA?pwd=tony",
+          "description": "[AI 工具] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1KJXt10VO06WUCTTbgoaxLA?pwd=tony",
+              "code": "tony"
+            },
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/7b41d5503142?pwd=HDsz",
+              "code": "HDsz"
+            }
+          ],
+          "note": "其它提取码 / 解压密码：tonyhub"
+        },
+        {
+          "id": "1798189405119",
+          "title": "剪映国际版",
+          "href": "https://pan.quark.cn/s/d8ecb8007b54",
+          "description": "[办公设计] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/d8ecb8007b54",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1vNQc9JPRR3rjPAxSOfcVZQ?pwd=8888",
+              "code": "8888"
+            },
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOdqDr5AdFIdnBUrX30RwHXZA1?pwd=zgjp#",
+              "code": "zgjp"
+            }
+          ]
+        },
+        {
+          "id": "1798189405120",
+          "title": "MineContext---给电脑装监控，记录你整天使用电脑的历史，接着按时间轴展示出来，就跟你的浏览记录长得差不多",
+          "href": "https://github.com/volcengine/MineContext/",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/volcengine/MineContext/",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405121",
+          "title": "新版Affinity by Canva 永久免费",
+          "href": "https://www.affinity.studio/download",
+          "description": "[办公设计] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://www.affinity.studio/download",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405122",
+          "title": "迅雷精简版",
+          "href": "https://www.123865.com/s/zglajv-nmk8d?pwd=e9Hh#",
+          "description": "[下载网络] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123865.com/s/zglajv-nmk8d?pwd=e9Hh#",
+              "code": "e9Hh"
+            },
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOcfP6N80htBL1sGiS-1hvszA1?pwd=mege",
+              "code": "mege"
+            }
+          ]
+        },
+        {
+          "id": "1798189405123",
+          "title": "电脑自动化操作助手AutomationOperation",
+          "href": "https://pan.xunlei.com/s/VOc8XyvWVDhm5EtPE4oTBH3yA1?pwd=qeu2#",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOc8XyvWVDhm5EtPE4oTBH3yA1?pwd=qeu2#",
+              "code": "qeu2"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1x4vIgpIOMLGXRuE5ogMIFQ?pwd=9999",
+              "code": "9999"
+            }
+          ]
+        },
+        {
+          "id": "1798189405124",
+          "title": "言犀键盘，一个免费开源的ai语音输入法。但不要以为就是一个语音转文字而已，能让你的语音秒变精修文案，情场职场全搞定！",
+          "href": "https://pan.quark.cn/s/9a5d5a7013dc?sessionid=#/list/share/298fe58660c3461bbccdde6fa14b5f64",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/9a5d5a7013dc?sessionid=#/list/share/298fe58660c3461bbccdde6fa14b5f64",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405125",
+          "title": "全免费AI一键生成爆款数字人口播",
+          "href": "https://github.com/LuoGen-AI/LuoGen-agent",
+          "description": "[AI 工具] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/LuoGen-AI/LuoGen-agent",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/11OdgqMxnUxaccsQ4KMjIKA?pwd=619v",
+              "code": "619v"
+            }
+          ]
+        },
+        {
+          "id": "1798189405126",
+          "title": "PinMe 开始，一行命令，永久免费上线。快速开始",
+          "href": "https://github.com/glitternetwork/pinme",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/glitternetwork/pinme",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405127",
+          "title": "CAA，安卓手机数据备份工具",
+          "href": "https://pan.quark.cn/s/cb821d443340",
+          "description": "[安卓应用] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/cb821d443340",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/18fGgrfot_a4GWxlY9iW1QA?pwd=8888",
+              "code": "8888"
+            },
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VObVpJVnrgv27EyzY_PdGbytA1?pwd=qs56#",
+              "code": "qs56"
+            }
+          ]
+        },
+        {
+          "id": "1798189405128",
+          "title": "爱派 AiPy，把 AI 带进现实！说出需求，即刻化身你的数字员工，自动操控电脑、手机、服务器、智能家居，颠覆你的工作方式。兼容 Windows、Mac操作系统及海光 CPU、银河麒麟、统信 UOS 等信创生态",
+          "href": "https://github.com/knownsec/aipyapp",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/knownsec/aipyapp",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405129",
+          "title": "Clash客户端下载-科学上网",
+          "href": "https://downloads.clash.wiki/clash_for_windows_pkg",
+          "description": "[下载网络] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://downloads.clash.wiki/clash_for_windows_pkg",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405130",
+          "title": "FydeOS下载地址，Chromium OS开源版本之一",
+          "href": "https://fydeos.io/download/vm/",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://fydeos.io/download/vm/",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405131",
+          "title": "balena etcher",
+          "href": "https://etcher.balena.io/#download-etcher",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://etcher.balena.io/#download-etcher",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405132",
+          "title": "安卓Win7",
+          "href": "https://pan.quark.cn/s/c031df4dcb41",
+          "description": "[安卓应用] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/c031df4dcb41",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1-ucj2WoizQdFSCZBOt-25A?pwd=8888",
+              "code": "8888"
+            },
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOYU8Aee34FuwLkZ0-b1YG2NA1?pwd=pxre#",
+              "code": "pxre"
+            }
+          ]
+        },
+        {
+          "id": "1798189405133",
+          "title": "工作流+模型免费薅，教程已AI全能修图神器",
+          "href": "https://pan.baidu.com/s/1Al9RLIOngE10t-y8V-gqHg?pwd=x1r1",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1Al9RLIOngE10t-y8V-gqHg?pwd=x1r1",
+              "code": "x1r1"
+            }
+          ]
+        },
+        {
+          "id": "1798189405134",
+          "title": "显示器亮度调整和系统声音调节",
+          "href": "https://pan.quark.cn/s/ae5c71a60a88",
+          "description": "[电脑软件] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/ae5c71a60a88",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1YMkMD7oyicS_gEBlpnaReA?pwd=8888",
+              "code": "8888"
+            },
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOY9cZRt_YNj1Gfc6gYhWlmUA1?pwd=a8rr#",
+              "code": "a8rr"
+            }
+          ]
+        },
+        {
+          "id": "1798189405135",
+          "title": "Meta engine",
+          "href": "https://github.com/shinyflvre/Mate-Engine",
+          "description": "[AI 工具] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/shinyflvre/Mate-Engine",
+              "code": ""
+            },
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/heshengtao/super-agent-party",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405136",
+          "title": "GitHub镜像加速站",
+          "href": "https://kkgithub.com/",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://kkgithub.com/",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405137",
+          "title": "文档翻译",
+          "href": "https://github.com/shinyflvre/Mate-Engine",
+          "description": "[办公设计] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/shinyflvre/Mate-Engine",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405138",
+          "title": "视频格式转换、下载工具",
+          "href": "https://pan.xunlei.com/s/VOWVWM_2VwqXvyp0MxslDsrOA1?pwd=v9ge#",
+          "description": "[影视音视频] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "影视音视频",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOWVWM_2VwqXvyp0MxslDsrOA1?pwd=v9ge#",
+              "code": "v9ge"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1KtO5dA-zNnP5dIx7EcBrFA?pwd=9999",
+              "code": "9999"
+            }
+          ]
+        },
+        {
+          "id": "1798189405139",
+          "title": "[Windows] 2024-08-09鲁大师绿色精简版6.1024.4050.809单文件版",
+          "href": "https://cloud.189.cn/t/AFz22eRbIZ3i",
+          "description": "[电脑软件] 共 4 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "天翼云盘",
+              "url": "https://cloud.189.cn/t/AFz22eRbIZ3i",
+              "code": ""
+            },
+            {
+              "ch": "123网盘",
+              "url": "https://www.123pan.com/s/aL7bVv-PPDgA?",
+              "code": ""
+            },
+            {
+              "ch": "123网盘",
+              "url": "https://file.io",
+              "code": ""
+            },
+            {
+              "ch": "123网盘",
+              "url": "https://file.io/uMNf9it2JHVb",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405140",
+          "title": "win模仿Mac桌面",
+          "href": "https://cloud.189.cn/t/bYnaYniI73Qf",
+          "description": "[电脑软件] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "天翼云盘",
+              "url": "https://cloud.189.cn/t/bYnaYniI73Qf",
+              "code": ""
+            },
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/be60aed2ff76",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://www.123pan.cn/s/TbNSVv-GWlUh.html",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405141",
+          "title": "Windows11轻松设置（最新版）",
+          "href": "https://www.123pan.com/s/1Zj8Vv-8bbcv.html",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123pan.com/s/1Zj8Vv-8bbcv.html",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405142",
+          "title": "临时离开，不方便锁屏，怕他人偷看？操作即锁屏+拍照留证",
+          "href": "https://pan.baidu.com/s/1bIrgz_t0oQxhgLmtAbW6rQ?pwd=52pj",
+          "description": "[电脑软件] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1bIrgz_t0oQxhgLmtAbW6rQ?pwd=52pj",
+              "code": "52pj"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.quark.cn/s/52d28372e067",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.xunlei.com/s/VOWQ6jATMEma7Af2jeMuhAMTA1?pwd=n5bp",
+              "code": "n5bp"
+            }
+          ]
+        },
+        {
+          "id": "1798189405143",
+          "title": "安卓应用提取为APK文件的项目",
+          "href": "https://github.com/AbdurazaaqMohammed/AntiSplit-M",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/AbdurazaaqMohammed/AntiSplit-M",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405144",
+          "title": "一款蓝奏云的替代品。专门提供apk的上传与分享的。最大单文件支持500m大小",
+          "href": "https://upload.app",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://upload.app",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405145",
+          "title": "伪装软件",
+          "href": "https://github.com/medianexapp/",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/medianexapp/",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405146",
+          "title": "手机打印apk：迅雷云盘",
+          "href": "https://pan.xunlei.com/s/VOV2h_P2lcseGoWxvBB26aQ4A1?pwd=zd3d#",
+          "description": "[安卓应用] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOV2h_P2lcseGoWxvBB26aQ4A1?pwd=zd3d#",
+              "code": "zd3d"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1modq3Jugef2kP69gV7OMGg?pwd=9999",
+              "code": "9999"
+            }
+          ]
+        },
+        {
+          "id": "1798189405147",
+          "title": "AutoTiny 是一款PC电脑端使用的自动化 录制 制作软件",
+          "href": "https://pan.xunlei.com/s/VOTMgpgHuNztSX5o42o4EWoMA1?pwd=fzty#",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOTMgpgHuNztSX5o42o4EWoMA1?pwd=fzty#",
+              "code": "fzty"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1zu8Q4d1cL4GZ2yP-rJXLfA?pwd=9999",
+              "code": "9999"
+            }
+          ]
+        },
+        {
+          "id": "1798189405148",
+          "title": "4K视频屏幕测试（视频文件）",
+          "href": "https://cloud.189.cn/t/fEraauqaqQv2",
+          "description": "[影视音视频] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "影视音视频",
+          "links": [
+            {
+              "ch": "天翼云盘",
+              "url": "https://cloud.189.cn/t/fEraauqaqQv2",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405149",
+          "title": "安卓微信QQ分享工具",
+          "href": "https://pan.xunlei.com/s/VNhtdkDNeBUYfrd02W11X-QJA1?pwd=g2gc#",
+          "description": "[安卓应用] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VNhtdkDNeBUYfrd02W11X-QJA1?pwd=g2gc#",
+              "code": "g2gc"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1U7EWzUwMdlkIz5R8ey8ucQ?pwd=9999",
+              "code": "9999"
+            }
+          ]
+        },
+        {
+          "id": "1798189405150",
+          "title": "bilinote",
+          "href": "https://www.bilinote.app/#%E7%9C%9F%E5%AE%9E%E6%80%A7%E6%9E%84%E5%BB%BAhttps://github.com/JefferyHcool/BiliNote",
+          "description": "[办公设计] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://www.bilinote.app/#%E7%9C%9F%E5%AE%9E%E6%80%A7%E6%9E%84%E5%BB%BAhttps://github.com/JefferyHcool/BiliNote",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405151",
+          "title": "Llpaler",
+          "href": "https://llplayer.com/#download",
+          "description": "[其他] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "其他",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://llplayer.com/#download",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405152",
+          "title": "新加坡美元U卡，免实名0元开卡，支持绑定苹果钱包和谷歌钱包以及微信支付宝！",
+          "href": "https://ypt.com/download",
+          "description": "[苹果 / iOS] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://ypt.com/download",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405153",
+          "title": "安卓补丁软件，下载网盘",
+          "href": "https://www.123865.com/s/88n0Vv-yy54",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123865.com/s/88n0Vv-yy54",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405154",
+          "title": "Aiseesoft Video Repair",
+          "href": "https://pan.xunlei.com/s/VOMMIb79mMNmVE8IuMlIojVlA1?pwd=vyeb#",
+          "description": "[影视音视频] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "影视音视频",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOMMIb79mMNmVE8IuMlIojVlA1?pwd=vyeb#",
+              "code": "vyeb"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/144OCWzSYwP2iauiYqQd74g?pwd=9999",
+              "code": "9999"
+            }
+          ]
+        },
+        {
+          "id": "1798189405155",
+          "title": "Signal",
+          "href": "https://signal.org/download/",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://signal.org/download/",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405156",
+          "title": "腾讯混元3D官网体验及开源社区地址",
+          "href": "https://github.com/Tencent/Hunyuan3D-2",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/Tencent/Hunyuan3D-2",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405157",
+          "title": "Android ADB 桌面应用程序",
+          "href": "https://github.com/liriliri/aya",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/liriliri/aya",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405158",
+          "title": "一个功能更全的AI桌面客户端",
+          "href": "https://github.com/CherryHQ/cherry-studio",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/CherryHQ/cherry-studio",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405159",
+          "title": "手机智能充电（复制链接到浏览器打开）",
+          "href": "https://pan.quark.cn/s/267d438a8b90",
+          "description": "[安卓应用] 共 4 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/267d438a8b90",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://1itao.lanzouf.com/b02gu9rv2j",
+              "code": ""
+            },
+            {
+              "ch": "123网盘",
+              "url": "https://www.123pan.com/s/hieA-hPnxH",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1MIhEdcNR46rlksL-ZhKb-A?pwd=cx8k",
+              "code": "cx8k"
+            }
+          ]
+        },
+        {
+          "id": "1798189405160",
+          "title": "AingDesk 「下载」地址，快来一起体验吧！",
+          "href": "https://github.com/aingdesk/",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/aingdesk/",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405161",
+          "title": "Hex-Rays IDA Pro",
+          "href": "https://pan.xunlei.com/s/VOH2SEqRVCvDo6EfZmk4SI92A1?pwd=z47m#",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOH2SEqRVCvDo6EfZmk4SI92A1?pwd=z47m#",
+              "code": "z47m"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1YWhtKaBVsOfonh7QNx2mEQ?pwd=6666",
+              "code": "6666"
+            }
+          ]
+        },
+        {
+          "id": "1798189405162",
+          "title": "imobie DroidKit",
+          "href": "https://www.123865.com/s/3meA-B3gJ3",
+          "description": "[苹果 / iOS] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123865.com/s/3meA-B3gJ3",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405163",
+          "title": "「iOS影视软件汇总和使用方法.txt」",
+          "href": "https://drive.uc.cn/s/f1c3ca1f37ed4",
+          "description": "[影视音视频] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "影视音视频",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://drive.uc.cn/s/f1c3ca1f37ed4",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405164",
+          "title": "牛蛙助手官方下载资源，网盘",
+          "href": "https://pan.ios222.com/",
+          "description": "[苹果 / iOS] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://pan.ios222.com/",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405165",
+          "title": "iOS可以用圈X来屏蔽，这个项目就有相关规则",
+          "href": "https://github.com/fmz200/wool_scripts",
+          "description": "[苹果 / iOS] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/fmz200/wool_scripts",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405166",
+          "title": "BlueStacks蓝叠模拟器 安卓模拟器",
+          "href": "https://caiyun.139.com/m/i?045CtycduD8xP",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "移动云盘",
+              "url": "https://caiyun.139.com/m/i?045CtycduD8xP",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405167",
+          "title": "win版本地文件批量改名",
+          "href": "https://xqu5.lanzouj.com/b0dcda7hi",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://xqu5.lanzouj.com/b0dcda7hi",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1y4b7dIAHriPjmTYfM8rSIA?pwd=xqu5",
+              "code": "xqu5"
+            }
+          ]
+        },
+        {
+          "id": "1798189405168",
+          "title": "PDF Shaper 15.6",
+          "href": "https://www.pdfshaper.com/download.html",
+          "description": "[办公设计] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://www.pdfshaper.com/download.html",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405169",
+          "title": "UmiOCR",
+          "href": "https://www.123pan.com/s/LyaDVv-97kCd.html",
+          "description": "[办公设计] 共 5 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123pan.com/s/LyaDVv-97kCd.html",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://wwx.lanzouj.com/iNyyV1g03r0d",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://wwx.lanzouj.com/b062fckne",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://wwx.lanzouj.com/b062fclhe",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://wwx.lanzouj.com/i5mk91g038ih",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405170",
+          "title": "谷歌chrome Driver下载",
+          "href": "https://sites.google.com/chromium.org/driver/downloads",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://sites.google.com/chromium.org/driver/downloads",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405171",
+          "title": "SwitchyOmega",
+          "href": "https://github.com/FelisCatus/SwitchyOmega",
+          "description": "[下载网络] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/FelisCatus/SwitchyOmega",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405172",
+          "title": "吾爱破解，第三方软件",
+          "href": "https://www.123pan.com/s/wbA9jv-6VcQA.html",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123pan.com/s/wbA9jv-6VcQA.html",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405173",
+          "title": "1.战力助手",
+          "href": "https://souluojun.lanzoum.com/iCZXq1ie8b6j",
+          "description": "[游戏] 共 9 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "游戏",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://souluojun.lanzoum.com/iCZXq1ie8b6j",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://souluojun.lanzoum.com/i4iZk1ie8bib",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://souluojun.lanzoum.com/iQTV41ie8boh",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://souluojun.lanzoum.com/iZnHN1hmirri",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://souluojun.lanzoum.com/iV85S1idzrid",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://souluojun.lanzoum.com/iGOtm1idzuib720",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://souluojun.lanzoum.com/iSSUf1hmijfi",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://souluojun.lanzoum.com/ivFgY1i7xcah",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://souluojun.lanzoum.com/iKzRm1hmik7g",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405174",
+          "title": "1、MSEdgeRedirect",
+          "href": "https://github.com/rcmaehl/MSEdgeRedirect",
+          "description": "[电脑软件] 共 4 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/rcmaehl/MSEdgeRedirect",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://wwx.lanzouj.com/i487A1j7wp3i",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://wwx.lanzouj.com/iPJAs1j7wpaf",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://wwx.lanzouj.com/iuTzr1j7wpbg",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405175",
+          "title": "图片、动效、视频编辑软件，迅雷云盘",
+          "href": "https://pan.xunlei.com/s/VNkYr30Cf34LBe1QqSdELnNgA1?pwd=ptm6#",
+          "description": "[办公设计] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VNkYr30Cf34LBe1QqSdELnNgA1?pwd=ptm6#",
+              "code": "ptm6"
+            }
+          ]
+        },
+        {
+          "id": "1798189405176",
+          "title": "万年历",
+          "href": "https://xqu5.lanzv.com/i5xm31lg6n4h",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://xqu5.lanzv.com/i5xm31lg6n4h",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405177",
+          "title": "中小学生课本下载，蓝奏云",
+          "href": "https://xqu5.lanzv.com/b0dcol59a",
+          "description": "[办公设计] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://xqu5.lanzv.com/b0dcol59a",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1S5S0rND0V_GowANMFHimLg?pwd=xqu5",
+              "code": "xqu5"
+            }
+          ]
+        },
+        {
+          "id": "1798189405178",
+          "title": "MacroDroid",
+          "href": "https://pan.xunlei.com/s/VNr0uJtNNtneo0Ar9Ifv0agOA1?pwd=aat8",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VNr0uJtNNtneo0Ar9Ifv0agOA1?pwd=aat8",
+              "code": "aat8"
+            }
+          ]
+        },
+        {
+          "id": "1798189405179",
+          "title": "影梭-虚拟定位软件",
+          "href": "https://xqu5.lanzv.com/b0dcos6fe",
+          "description": "[苹果 / iOS] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://xqu5.lanzv.com/b0dcos6fe",
+              "code": ""
+            },
+            {
+              "ch": "123网盘",
+              "url": "https://www.123pan.com/s/3meA-XiBJ3.html",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405180",
+          "title": "Stable Diffusion的配置要求如下",
+          "href": "https://pan.quark.cn/s/4ac7b141c30e",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/4ac7b141c30e",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405181",
+          "title": "软件名称：SnapEdit",
+          "href": "https://www.123pan.com/s/YwZGjv-YjJWv.html",
+          "description": "[办公设计] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123pan.com/s/YwZGjv-YjJWv.html",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405182",
+          "title": "Switch游戏库随便玩",
+          "href": "https://www.123pan.com/s/VzVA-BxSbd.html",
+          "description": "[游戏] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "游戏",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123pan.com/s/VzVA-BxSbd.html",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405183",
+          "title": "Yuzu 模拟器和网上找来的固件以及 Key 分流到了云盘，老规矩，大家自取即可",
+          "href": "https://www.123pan.com/s/LyaDVv-J3mCd.html",
+          "description": "[游戏] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "游戏",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123pan.com/s/LyaDVv-J3mCd.html",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405184",
+          "title": "网页转应用：蓝奏云下载",
+          "href": "https://souluojun.lanzoum.com/iwmcb1r96otc?w1",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://souluojun.lanzoum.com/iwmcb1r96otc?w1",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405185",
+          "title": "MIST」是一款开源、免费，专注于制作 macOS 安装盘/恢复工具的 App",
+          "href": "https://github.com/ninxsoft/Mist",
+          "description": "[苹果 / iOS] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/ninxsoft/Mist",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405186",
+          "title": "科二驾考模拟器软件下载，蓝奏云",
+          "href": "https://aunger.lanzouo.com/iCIH31uccb4b",
+          "description": "[游戏] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "游戏",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://aunger.lanzouo.com/iCIH31uccb4b",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405187",
+          "title": "一点红语音合成",
+          "href": "https://xqu5.lanzoub.com/ia6Gj1uhle6f",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://xqu5.lanzoub.com/ia6Gj1uhle6f",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405188",
+          "title": "Blender是一款开源、多功能的3D图形软件，适用于建模、渲染、动画制作、视频编辑、特效合成等多个领域，且可在Windows、Mac和Linux等平台上运行",
+          "href": "https://www.blender.org/download/",
+          "description": "[办公设计] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://www.blender.org/download/",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405189",
+          "title": "微信数据聊天记录导出项目",
+          "href": "https://github.com/LC044/WeChatMsg",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/LC044/WeChatMsg",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405190",
+          "title": "自动精灵-蓝奏云",
+          "href": "https://xqu5.lanzouq.com/b0dabrcpe",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://xqu5.lanzouq.com/b0dabrcpe",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://xqu5.lanzoub.com/b0dab59xc",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405191",
+          "title": "Bosskey：蓝奏云",
+          "href": "https://xqu5.lanzoub.com/i001ykhet7c",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://xqu5.lanzoub.com/i001ykhet7c",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://xqu5.lanzoub.com/iLbSf20d40ch",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405192",
+          "title": "行车记录仪视频查看编辑器",
+          "href": "https://www.123pan.com/s/3meA-SXIJ3.html",
+          "description": "[影视音视频] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "影视音视频",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123pan.com/s/3meA-SXIJ3.html",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405193",
+          "title": "秒点电脑远控（个人用户免费，付费会员支持自定义域名）",
+          "href": "https://www.geelevel.com/softwaredownload.html",
+          "description": "[下载网络] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://www.geelevel.com/softwaredownload.html",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405194",
+          "title": "1️⃣一键冻结",
+          "href": "https://wwx.lanzouj.com/ipY6A21zwgre",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://wwx.lanzouj.com/ipY6A21zwgre",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405195",
+          "title": "3️⃣收藏夹管理",
+          "href": "https://wwx.lanzouj.com/iu5x921zwgsf",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://wwx.lanzouj.com/iu5x921zwgsf",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405196",
+          "title": "4️⃣万能嗅探",
+          "href": "https://wwx.lanzouj.com/iBUwc21zwerc",
+          "description": "[下载网络] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://wwx.lanzouj.com/iBUwc21zwerc",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405197",
+          "title": "MyGesture",
+          "href": "https://xqu5.lanzoub.com/i305o0pdgo9i",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://xqu5.lanzoub.com/i305o0pdgo9i",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405198",
+          "title": "2.让PDF看起来像扫描件-Look Scanned",
+          "href": "https://github.com/rwv/lookscanned.io",
+          "description": "[办公设计] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/rwv/lookscanned.io",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405199",
+          "title": "数据恢复软件，蓝奏云",
+          "href": "https://xqu5.lanzoub.com/b02xdm32if",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://xqu5.lanzoub.com/b02xdm32if",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405200",
+          "title": "QuickFix v2.2.24工具中心.exe",
+          "href": "https://pan.baidu.com/s/1ysOukMwNJ3Zyyh-I3kjUvA?pwd=aevm",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1ysOukMwNJ3Zyyh-I3kjUvA?pwd=aevm",
+              "code": "aevm"
+            }
+          ]
+        },
+        {
+          "id": "1798189405201",
+          "title": "staticrypt",
+          "href": "https://github.com/robinmoisson/staticrypt",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/robinmoisson/staticrypt",
+              "code": ""
+            }
+          ],
+          "note": "为静态网站提供密码保护功能"
+        },
+        {
+          "id": "1798189405202",
+          "title": "Chrome Driver-谷歌浏览器驱动下载",
+          "href": "https://googlechromelabs.github.io/chrome-for-testing/https://github.com/GoogleChromeLabs/chrome-for-testing#other-api-endpoints",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://googlechromelabs.github.io/chrome-for-testing/https://github.com/GoogleChromeLabs/chrome-for-testing#other-api-endpoints",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405203",
+          "title": "提取视频图片文字，蓝奏云",
+          "href": "https://xqu5.lanzoub.com/b02xds6fnc",
+          "description": "[办公设计] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://xqu5.lanzoub.com/b02xds6fnc",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405204",
+          "title": "免费雷子",
+          "href": "https://gaoyage.lanzn.com/b0e3wi6ze",
+          "description": "[其他] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "其他",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://gaoyage.lanzn.com/b0e3wi6ze",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405205",
+          "title": "熊猫助手自动化",
+          "href": "https://www.123865.com/s/3meA-dlwJ3",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123865.com/s/3meA-dlwJ3",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/18vWvsep8FGcQImDGn2goig?pwd=6666",
+              "code": "6666"
+            }
+          ]
+        },
+        {
+          "id": "1798189405206",
+          "title": "旋风加速器_免费版",
+          "href": "https://drive.uc.cn/s/25cb78625bae4?public=1",
+          "description": "[下载网络] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://drive.uc.cn/s/25cb78625bae4?public=1",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405207",
+          "title": "FreeDomain",
+          "href": "https://github.com/DigitalPlatDev/FreeDomain",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/DigitalPlatDev/FreeDomain",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405208",
+          "title": "97网盘-10T空间，但是单文件不能超过200MB",
+          "href": "https://www.97pan.cn",
+          "description": "[下载网络] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://www.97pan.cn",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405209",
+          "title": "MuMu模拟器国际版，官方网址",
+          "href": "https://a11.gdl.netease.com/MuMu_6.0.1_gw-overseas12_all_1783414436.exe",
+          "description": "[安卓应用] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://a11.gdl.netease.com/MuMu_6.0.1_gw-overseas12_all_1783414436.exe",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://a11.gdl.netease.com/MuMuARM_1.8.5-global_gw-arm-download.exe",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://a11.gdl.netease.com/MuMuPlayer_1.8.15_global.dmg",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405210",
+          "title": "雷电模拟器14",
+          "href": "https://lddl01.ldmnq.com/downloader/ldplayerinst14.exe",
+          "description": "[安卓应用] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://lddl01.ldmnq.com/downloader/ldplayerinst14.exe",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://apps.microsoft.com/detail/xpdl1x0tzw4wdc?hl=zh-cn",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405211",
+          "title": "MouseInc全局鼠标手势",
+          "href": "https://isharepc.lanzoul.com/b030qdosbc",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://isharepc.lanzoul.com/b030qdosbc",
+              "code": ""
+            }
+          ],
+          "note": "其它提取码 / 解压密码：2zuj"
+        },
+        {
+          "id": "1798189405212",
+          "title": "FluxDown-0.1.46 磁力下载器",
+          "href": "https://isharepc.lanzoul.com/i73ZY3rz63pa",
+          "description": "[下载网络] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://isharepc.lanzoul.com/i73ZY3rz63pa",
+              "code": ""
+            },
+            {
+              "ch": "蓝奏云",
+              "url": "https://isharepc.lanzoul.com/irVAH3rzfbda",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405213",
+          "title": "eSIM读写工具",
+          "href": "https://n.lpa.ee/zh/download",
+          "description": "[苹果 / iOS] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://n.lpa.ee/zh/download",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405214",
+          "title": "BrowserAct",
+          "href": "https://github.com/browser-act/skills/tree/main/browser-act",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/browser-act/skills/tree/main/browser-act",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405215",
+          "title": "PerfScan，需要自签安装，查看充电器是否原装充电器",
+          "href": "https://pan.quark.cn/s/52eb8916c2b9",
+          "description": "[苹果 / iOS] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/52eb8916c2b9",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405216",
+          "title": "W10Privacy神器帮你拿捏全部隐私权限",
+          "href": "https://pan.baidu.com/s/1Qp6_3ZU7BRjhB7wAoRHI0A?pwd=9999",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1Qp6_3ZU7BRjhB7wAoRHI0A?pwd=9999",
+              "code": "9999"
+            },
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOtc2yg3h2I4i3BHL_yEVVlKA1?pwd=4xvj",
+              "code": "4xvj"
+            }
+          ]
+        },
+        {
+          "id": "1798189405217",
+          "title": "雷池WAF，web应用网站防御工具",
+          "href": "https://github.com/chaitin/SafeLine",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/chaitin/SafeLine",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405218",
+          "title": "最新 IPCC 70.0",
+          "href": "https://pan.baidu.com/s/1PEU5gFGll2tFd95exomhlA?pwd=t86s",
+          "description": "[苹果 / iOS] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1PEU5gFGll2tFd95exomhlA?pwd=t86s",
+              "code": "t86s"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1dUwEp-1BPpNH6cQZi1TUwA?pwd=qfg4",
+              "code": "qfg4"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1uVF-vNSrbApDzosgZaj1pg?pwd=ptrd",
+              "code": "ptrd"
+            }
+          ]
+        },
+        {
+          "id": "1798189405219",
+          "title": "ClawHub镜像站",
+          "href": "https://github.com/TammyTan516/relationship-training-skill",
+          "description": "[AI 工具] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/TammyTan516/relationship-training-skill",
+              "code": ""
+            },
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/agenmod/immortal-skill",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405220",
+          "title": "联想超级互联",
+          "href": "https://apps.microsoft.com/detail/xp8jrf5sxv03zm",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://apps.microsoft.com/detail/xp8jrf5sxv03zm",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405221",
+          "title": "ApkClaw相关的项目地址如下",
+          "href": "https://github.com/apkclaw-team/",
+          "description": "[安卓应用] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/apkclaw-team/",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://static.apkclaw.net/apk/ApkClaw_v0.0.1.apk",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405222",
+          "title": "Andclaw 是由个人开发者开源的一个Android自动化工具，核心理念是\"让AI像人类一样使用你的手机\"",
+          "href": "https://github.com/andforce/Andclaw",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/andforce/Andclaw",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405223",
+          "title": "TG改造成无限网盘",
+          "href": "https://github.com/caamer20/Telegram-Drive",
+          "description": "[下载网络] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/caamer20/Telegram-Drive",
+              "code": ""
+            },
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/caamer20/Telegram-Drive-ForVPNs",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405224",
+          "title": "多个版本的Office精简版",
+          "href": "https://pan.quark.cn/s/4a8c7baaf3ed",
+          "description": "[办公设计] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/4a8c7baaf3ed",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/5Mt8Xvfs6pJkIc8q7yACOXg",
+              "code": ""
+            },
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOp10H5VJidXBoL1KX3lgnqUA1?pwd=aaga#",
+              "code": "aaga"
+            }
+          ]
+        },
+        {
+          "id": "1798189405225",
+          "title": "七情六欲skills",
+          "href": "https://github.com/Lniosy/qiqing-liuyu",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/Lniosy/qiqing-liuyu",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405226",
+          "title": "盒子系统切换软件",
+          "href": "https://pan.xunlei.com/s/VNtzOxCJ3hY7S_ZcqgGqEuI1A1?pwd=cyti#",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VNtzOxCJ3hY7S_ZcqgGqEuI1A1?pwd=cyti#",
+              "code": "cyti"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1CcVD4sveJ_xZ9II2FN1BVQ?pwd=6666",
+              "code": "6666"
+            }
+          ]
+        },
+        {
+          "id": "1798189405227",
+          "title": "安卓手机下载海外APK",
+          "href": "https://apkpure.net/",
+          "description": "[安卓应用] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://apkpure.net/",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://www.uptodown.com/Uptodown",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://www.apkmirror.com/",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405228",
+          "title": "一个L4级AI互动课堂平台，可以根据你上传的任何东西， 比如如PDF、讲义、课本、论文等等， 使用Agentic 课堂播放引擎， 生成一个结构完整的互动式的AI课程",
+          "href": "https://github.com/THU-MAIC/OpenMAIC?tab=readme-ov-file",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/THU-MAIC/OpenMAIC?tab=readme-ov-file",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405229",
+          "title": "Docker Desktop",
+          "href": "https://docs.docker.com/desktop/setup/install/windows-install/",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://docs.docker.com/desktop/setup/install/windows-install/",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405230",
+          "title": "Node.js安装",
+          "href": "https://nodejs.org/zh-cn/download",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://nodejs.org/zh-cn/download",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://git-scm.com/install/windows",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405231",
+          "title": "MyKeymap键盘按键映射",
+          "href": "https://pan.xunlei.com/s/VOn_tec2iqRdRHQ_8sWGbQeOA1?pwd=kihq#",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOn_tec2iqRdRHQ_8sWGbQeOA1?pwd=kihq#",
+              "code": "kihq"
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1CKT02uFA61Ajb6aFFNawLA?pwd=9999",
+              "code": "9999"
+            }
+          ]
+        },
+        {
+          "id": "1798189405232",
+          "title": "Win XP壁纸壁纸重制版",
+          "href": "https://iplaysoft.lanzouq.com/i1xd93kcvnza",
+          "description": "[办公设计] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://iplaysoft.lanzouq.com/i1xd93kcvnza",
+              "code": ""
+            },
+            {
+              "ch": "123网盘",
+              "url": "https://www.123865.com/s/4ZA9-K6kVd?pwd=A15B",
+              "code": "A15B"
+            }
+          ]
+        },
+        {
+          "id": "1798189405233",
+          "title": "iOS 旧版应用下载（复制链接到浏览器打开）",
+          "href": "https://pan.quark.cn/s/2de56e24a8df",
+          "description": "[苹果 / iOS] 共 4 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/2de56e24a8df",
+              "code": ""
+            },
+            {
+              "ch": "123网盘",
+              "url": "https://www.123pan.com/s/hieA-e5CxH",
+              "code": ""
+            },
+            {
+              "ch": "123网盘",
+              "url": "https://url26.ctfile.com/d/948726-161437087-3c97b2?p=210201",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1E7VkeXTGzHq3sHPKu7WrMw?pwd=pgdm",
+              "code": "pgdm"
+            }
+          ]
+        },
+        {
+          "id": "1798189405234",
+          "title": "OpenCode",
+          "href": "https://opencode.ai/download",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://opencode.ai/download",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405235",
+          "title": "XDM下载器",
+          "href": "https://isharepc.lanzoul.com/iuciv3jq81zi",
+          "description": "[下载网络] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://isharepc.lanzoul.com/iuciv3jq81zi",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405236",
+          "title": "Win10Win11可装的Win7小游戏",
+          "href": "https://pan.quark.cn/s/a0d4d2624616",
+          "description": "[游戏] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "游戏",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/a0d4d2624616",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/15NtVIlEfGIgGQoaVjdQ5Xw?pwd=8888",
+              "code": "8888"
+            },
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOl-WsxXVMKgiu5aIQr3-mecA1?pwd=msni#",
+              "code": "msni"
+            }
+          ]
+        },
+        {
+          "id": "1798189405237",
+          "title": "看图工具",
+          "href": "https://iplaysoft.lanzouq.com/ifnyW3hsqood",
+          "description": "[办公设计] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "办公设计",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://iplaysoft.lanzouq.com/ifnyW3hsqood",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405238",
+          "title": "iCloud 安卓封装网页apk测试版",
+          "href": "https://github.com/liguobao/FindMyDevice/releases",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/liguobao/FindMyDevice/releases",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405239",
+          "title": "安卓软件",
+          "href": "https://cloud.189.cn/t/RFVfIjaiErqa",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "天翼云盘",
+              "url": "https://cloud.189.cn/t/RFVfIjaiErqa",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405240",
+          "title": "Windows X-Lite（ Optimum 11）",
+          "href": "https://appscross.com/as-tools/d/pub%20Tools/Windows-X-Lite/%5BWindows%20X-Lite%5D%20Optimum%2011%2026H1%20Pro%20v2.zip?sign=GN6qIujcn-uiHKjmdQOpzXkGD40Y1cAtfH-36ECaiAk=:0",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://appscross.com/as-tools/d/pub%20Tools/Windows-X-Lite/%5BWindows%20X-Lite%5D%20Optimum%2011%2026H1%20Pro%20v2.zip?sign=GN6qIujcn-uiHKjmdQOpzXkGD40Y1cAtfH-36ECaiAk=:0",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405241",
+          "title": "苹果app降级工具DLiPA（需要先签名本软件安装，然后再从本软件降级需要的软件）",
+          "href": "https://www.123865.com/s/88n0Vv-jmGp",
+          "description": "[苹果 / iOS] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "123网盘",
+              "url": "https://www.123865.com/s/88n0Vv-jmGp",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405242",
+          "title": "修音软件Melodyne",
+          "href": "https://pan.quark.cn/s/f407f0734a0b",
+          "description": "[影视音视频] 共 3 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "影视音视频",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/f407f0734a0b",
+              "code": ""
+            },
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1jZVmjnH09lexk4b4OW1jyg?pwd=8888",
+              "code": "8888"
+            },
+            {
+              "ch": "迅雷云盘",
+              "url": "https://pan.xunlei.com/s/VOjJNd5iMfANv251ht9tLBIPA1?pwd=kfnm#",
+              "code": "kfnm"
+            }
+          ]
+        },
+        {
+          "id": "1798189405243",
+          "title": "RustDesk软件下载GitHub",
+          "href": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.4",
+          "description": "[下载网络] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.4",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405244",
+          "title": "Bulk Crap Uninstaller 软件强力卸载工具",
+          "href": "https://github.com/Klocman/Bulk-Crap-Uninstaller",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/Klocman/Bulk-Crap-Uninstaller",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405245",
+          "title": "迅雷9精简版",
+          "href": "https://aunger.lanzouv.com/i3a1I40t5k7g",
+          "description": "[下载网络] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "蓝奏云",
+              "url": "https://aunger.lanzouv.com/i3a1I40t5k7g",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405246",
+          "title": "PancakeStore 网盘镜像",
+          "href": "https://pan.baidu.com/s/1jMrBYiJn4rVDPdFSwExvIQ?pwd=jkni",
+          "description": "[下载网络] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "下载网络",
+          "links": [
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1jMrBYiJn4rVDPdFSwExvIQ?pwd=jkni",
+              "code": "jkni"
+            },
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/8e69d71adc56",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405247",
+          "title": "iOS 模拟器 + 真机自动化插件",
+          "href": "https://github.com/ZSeven-W/dsh-ios",
+          "description": "[苹果 / iOS] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/ZSeven-W/dsh-ios",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405248",
+          "title": "Android 模拟器 + 真机自动化插件",
+          "href": "https://github.com/ZSeven-W/dsh-android",
+          "description": "[安卓应用] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/ZSeven-W/dsh-android",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405249",
+          "title": "OpenMAIC（GitHub 源码）",
+          "href": "https://github.com/THU-MAIC/OpenMAIC",
+          "description": "[电脑软件] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/THU-MAIC/OpenMAIC",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405250",
+          "title": "DiPlay（安卓车机 CarPlay）",
+          "href": "https://github.com/serein-morii/DiPlay-CN/releases/download/v0.2.12-cn.6/DiPlay-cn-v0.2.12-cn.6.apk",
+          "description": "[苹果 / iOS] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/serein-morii/DiPlay-CN/releases/download/v0.2.12-cn.6/DiPlay-cn-v0.2.12-cn.6.apk",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405251",
+          "title": "AirCard-Windows 版（Apple 钱包卡面工具）",
+          "href": "https://github.com/Lumid-Off/AirCard-Windows/releases/download/v1.2.4/aircard.exe",
+          "description": "[苹果 / iOS] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "GitHub",
+              "url": "https://github.com/Lumid-Off/AirCard-Windows/releases/download/v1.2.4/aircard.exe",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405252",
+          "title": "轻松签在线签名",
+          "href": "https://pan.iosku.top",
+          "description": "[苹果 / iOS] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "苹果 / iOS",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://pan.iosku.top",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://app.ioszc.com/appstore",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405253",
+          "title": "仔仔《AI漫剧短视频制作全流程》",
+          "href": "https://pan.baidu.com/s/1ZT5n5KZLHXnCruV8HN9Q1w",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "百度网盘",
+              "url": "https://pan.baidu.com/s/1ZT5n5KZLHXnCruV8HN9Q1w",
+              "code": "2mzc"
+            }
+          ]
+        },
+        {
+          "id": "1798189405254",
+          "title": "AI 情感故事动画教学",
+          "href": "https://pan.quark.cn/s/f19aa0c66cfb",
+          "description": "[AI 工具] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "AI 工具",
+          "links": [
+            {
+              "ch": "夸克网盘",
+              "url": "https://pan.quark.cn/s/f19aa0c66cfb",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405255",
+          "title": "高码率资源（腾讯文档）",
+          "href": "https://docs.qq.com/doc/DR2RCWk1raFFKYkZq",
+          "description": "[影视音视频] 共 1 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "影视音视频",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://docs.qq.com/doc/DR2RCWk1raFFKYkZq",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405256",
+          "title": "CleanYourTV",
+          "href": "https://cleanyour.tv/",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://cleanyour.tv/",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://github.com/Gathin23/cleanyourtv",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405257",
+          "title": "Aerial",
+          "href": "https://aerial.qust.me/",
+          "description": "[电脑软件] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "电脑软件",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://aerial.qust.me/",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://github.com/pengchujin/aerial-tv",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405258",
+          "title": "追剧么",
+          "href": "https://zhuiju.me/",
+          "description": "[影视音视频] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "影视音视频",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://zhuiju.me/",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://github.com/laoma528/awesome-zhuiju-free",
+              "code": ""
+            }
+          ]
+        },
+        {
+          "id": "1798189405259",
+          "title": "iDroid",
+          "href": "https://idroid.run/",
+          "description": "[安卓应用] 共 2 条渠道 · 点击查看全部链接",
+          "enabled": true,
+          "cat": "安卓应用",
+          "links": [
+            {
+              "ch": "下载 / 官网",
+              "url": "https://idroid.run/",
+              "code": ""
+            },
+            {
+              "ch": "下载 / 官网",
+              "url": "https://github.com/tiann/idroid",
+              "code": ""
+            }
+          ]
+        }
+      ],
       "subCategories": []
     }
   ]

@@ -14,9 +14,12 @@ interface VideoCardProps {
 
 export function VideoCard({ item }: VideoCardProps) {
     const [isOpen, setIsOpen] = useState(false)
+    const [isDetailOpen, setIsDetailOpen] = useState(false)
     const [imageLoaded, setImageLoaded] = useState(false)
     const [imageError, setImageError] = useState(false)
     const { videoConfig } = item
+    const links = item.links || []
+    const hasDetail = links.length > 0 || !!item.detailText
 
     const isExternalIcon = item.icon?.startsWith('http') || item.icon?.startsWith('//')
     const isLocalIcon = item.icon && !isExternalIcon
@@ -33,7 +36,10 @@ export function VideoCard({ item }: VideoCardProps) {
         : coverPath
 
     const handleCardClick = (e: React.MouseEvent) => {
-        if (videoConfig) {
+        if (hasDetail) {
+            e.preventDefault()
+            setIsDetailOpen(true)
+        } else if (videoConfig) {
             e.preventDefault()
             setIsOpen(true)
         } else if (item.href) {
@@ -80,8 +86,90 @@ export function VideoCard({ item }: VideoCardProps) {
         return null
     }
 
+    // 资源详情内容（多通道下载 / 文档文章，不拆链接）
+    const renderDetailContent = () => (
+        <div className="p-5 sm:p-6 space-y-4">
+            <div className="space-y-1">
+                <h3 className="text-base font-semibold leading-snug text-foreground pr-8">
+                    {item.title}
+                </h3>
+                {(item.cat || links.length > 0) && (
+                    <p className="text-xs text-muted-foreground">
+                        {item.cat ? `分类：${item.cat}` : ''}
+                        {item.cat && links.length > 0 ? '　' : ''}
+                        {links.length > 0 ? `渠道：${links.length} 条` : ''}
+                    </p>
+                )}
+                {item.description && (
+                    <p className="text-xs text-muted-foreground">{item.description}</p>
+                )}
+            </div>
+
+            {links.length > 0 && (
+                <div className="space-y-2">
+                    {links.map((link, index) => (
+                        <div key={`${link.url}-${index}`} className="rounded-lg border border-border/60 bg-muted/30 p-3 space-y-1">
+                            <div className="flex flex-wrap items-center gap-2">
+                                <span className="text-xs font-mono text-muted-foreground">
+                                    {String(index + 1).padStart(2, '0')}
+                                </span>
+                                <b className="text-sm text-foreground">{link.ch || '下载'}</b>
+                                {link.code && (
+                                    <span className="px-1.5 py-0.5 rounded bg-primary/10 text-primary text-xs">
+                                        提取码 {link.code}
+                                    </span>
+                                )}
+                                <a
+                                    href={link.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    onClick={(e) => e.stopPropagation()}
+                                    className="ml-auto text-xs text-primary hover:underline"
+                                >
+                                    打开 ↗
+                                </a>
+                            </div>
+                            <p className="text-[11px] text-muted-foreground break-all">{link.url}</p>
+                        </div>
+                    ))}
+                </div>
+            )}
+
+            {item.note && (
+                <p className="text-xs text-muted-foreground border-t border-border/50 pt-3">
+                    备注：{item.note}
+                </p>
+            )}
+
+            {item.detailText && (
+                <div className="text-sm text-foreground whitespace-pre-wrap leading-relaxed border-t border-border/50 pt-3">
+                    {item.detailText}
+                </div>
+            )}
+
+            {links.length === 0 && item.href && (
+                <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="inline-block text-sm text-primary hover:underline"
+                >
+                    打开原链接 ↗
+                </a>
+            )}
+        </div>
+    )
+
     // 获取平台标识
     const getPlatformBadge = () => {
+        if (hasDetail) {
+            return (
+                <span className="absolute top-2 left-2 px-2 py-0.5 text-xs font-medium bg-primary/90 text-primary-foreground rounded-md backdrop-blur-sm">
+                    {links.length > 0 ? `${links.length} 条渠道` : '文档'}
+                </span>
+            )
+        }
         if (videoConfig?.type === 'bilibili') {
             return (
                 <span className="absolute top-2 left-2 px-2 py-0.5 text-xs font-medium bg-pink-500/90 text-white rounded-md backdrop-blur-sm">
@@ -166,6 +254,19 @@ export function VideoCard({ item }: VideoCardProps) {
                     )}
                 </div>
             </div>
+
+            {/* 资源详情弹窗（多通道链接 / 文档文章） */}
+            {hasDetail && (
+                <Dialog open={isDetailOpen} onOpenChange={setIsDetailOpen}>
+                    <DialogContent className="sm:max-w-[680px] max-h-[85vh] overflow-y-auto p-0 bg-card border-border">
+                        <div className="sr-only">
+                            <DialogTitle>{item.title}</DialogTitle>
+                            <DialogDescription>资源详情：{item.title}</DialogDescription>
+                        </div>
+                        {renderDetailContent()}
+                    </DialogContent>
+                </Dialog>
+            )}
 
             {/* 视频播放弹窗 */}
             {videoConfig && (
