@@ -2677,6 +2677,15 @@
               "description": "ALink Apps 官网分发版，在 iPhone 上用手上的 APK 安装安卓应用并附带 Linux 终端；推荐用 TrollStore 安装运行，也可用自己的开发者账号签名安装。",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "site_1798186376624_3ksskd14x",
+              "title": "BariStore",
+              "href": "https://barismd.github.io/BariStore/",
+              "description": "使用免费的AppleID，在您的iPhone或iPad上安装、刷新和更新侧载应用。无需电脑，可在a-Shellmini中运行。",
+              "icon": "https://barismd.github.io/logo.png",
+              "useDefaultIcon": true,
+              "enabled": true
             }
           ]
         },
