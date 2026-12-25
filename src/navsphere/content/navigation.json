@@ -3106,6 +3106,15 @@
               "description": "敲键盘的小黑猫，住进你的桌面（免费桌面宠物）",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "site_1798186605609_g3xmmvqyd",
+              "title": "GetFoss",
+              "href": "https://getfoss.space",
+              "description": "专门收录GitHub上免费开源软件，支持 Android、iOS、Windows、macOS、Linux，连自托管项目都能找。\n直接按系统、分类搜索，查看软件截图、版本、Star 数，一键跳转官方 GitHub Releases 下载。",
+              "icon": "/assets/favicon_1798186482473.svg",
+              "useDefaultIcon": true,
+              "enabled": true
             }
           ]
         }
