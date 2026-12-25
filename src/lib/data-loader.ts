@@ -1,5 +1,5 @@
 import type { SiteConfig, SiteInfo } from '@/types/site'
-import type { NavigationData, NavigationDataRaw, NavigationItem, NavigationSubItem, NavigationSubItemRaw, VideoConfig } from '@/types/navigation'
+import type { NavigationData, NavigationDataRaw, NavigationItem, NavigationSubItem, NavigationSubItemRaw, ResourceLink, VideoConfig } from '@/types/navigation'
 
 export function processSiteData(siteDataRaw: SiteInfo): SiteConfig {
     return {
@@ -39,6 +39,16 @@ export function processNavigationSubItem(item: NavigationSubItemRaw): Navigation
         }
     }
 
+    const links: ResourceLink[] | undefined = Array.isArray(item.links)
+        ? item.links
+            .filter(l => l && typeof l.url === 'string')
+            .map(l => ({
+                ch: typeof l.ch === 'string' ? l.ch : undefined,
+                url: l.url,
+                code: typeof l.code === 'string' ? l.code : undefined
+            }))
+        : undefined
+
     return {
         id: item.id,
         title: item.title,
@@ -47,7 +57,11 @@ export function processNavigationSubItem(item: NavigationSubItemRaw): Navigation
         icon: item.icon,
         useDefaultIcon: item.useDefaultIcon,
         enabled: item.enabled,
-        videoConfig
+        videoConfig,
+        links,
+        note: typeof item.note === 'string' ? item.note : undefined,
+        cat: typeof item.cat === 'string' ? item.cat : undefined,
+        detailText: typeof item.detailText === 'string' ? item.detailText : undefined
     }
 }
 
