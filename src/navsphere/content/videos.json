@@ -341,7 +341,7 @@
     {
       "id": "1769594423824",
       "title": "教程文档",
-      "icon": "FileText",
+      "icon": "Link",
       "description": "",
       "enabled": true,
       "items": [
@@ -533,7 +533,7 @@
     {
       "id": "1769594436386",
       "title": "下载合辑",
-      "icon": "Link",
+      "icon": "FileText",
       "description": "",
       "enabled": true,
       "items": [],
