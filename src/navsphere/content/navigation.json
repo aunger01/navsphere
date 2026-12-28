@@ -1219,6 +1219,38 @@
               "id": "4_21",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "4_22",
+              "title": "在线之家",
+              "href": "https://zxzjhd.com",
+              "description": "主打美剧、韩剧等海外热门剧集在线观看的影视站，按更新与剧集分栏提供在线播放入口。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "4_23",
+              "title": "发现 TV",
+              "href": "https://faxiantv.cc",
+              "description": "免费在线影视搜索与观看平台，收录电影与电视剧资源，支持按片名检索与分类浏览。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "4_24",
+              "title": "Libvio",
+              "href": "https://libvio.lat",
+              "description": "海外剧集与影片资源站，主打高清在线播放与快速更新，按影视类型索引。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "4_25",
+              "title": "不想看片",
+              "href": "https://v.bxkp.org",
+              "description": "美剧、韩剧、日剧、英剧与电影电视剧导航站，按地区与类型精选全球影视资源入口，并提供影视搜索与多类资源聚合。",
+              "icon": "",
+              "enabled": true
             }
           ]
         },
@@ -1541,6 +1573,46 @@
               "description": "在线书源/漫画源列表，支持一键复制源链接",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "6_9",
+              "title": "Z-Library",
+              "href": "https://zh.z-library.sk",
+              "description": "知名电子书检索与下载站，涵盖图书与学术文献，支持按书名、作者、ISBN 与语言检索并提供多种格式，此为中文入口。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "6_10",
+              "title": "WeLib",
+              "href": "https://zh.welib.org",
+              "description": "开源自建数字图书馆，收录四千三百万册书籍与九千八百万篇论文，支持在线阅读与检索，全部免费。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "6_11",
+              "title": "Anna’s Archive",
+              "href": "https://annas-archive.gl",
+              "description": "面向图书与学术论文的开放检索归档站，可按书名、作者、ISBN 与发布源检索，并聚合多个镜像入口，主打长期保存人类知识档案。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "6_12",
+              "title": "苦瓜书盘",
+              "href": "https://kgbook.com",
+              "description": "老牌中文电子书分享站，提供 PDF、MOBI、EPUB 等格式下载，按分类与书单整理，注册后可参与书友交流。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "6_13",
+              "title": "电子书宝库",
+              "href": "https://github.com/jbiaojerry/ebook-treasure-chest",
+              "description": "GitHub 上汇总的电子书下载资源库，分类整理经典文学、经管励志、终身学习、职场创业与技术手册等书单及下载入口。",
+              "icon": "",
+              "enabled": true
             }
           ]
         },
@@ -1630,6 +1702,38 @@
               "description": "天使音乐网页版：在浏览器中整理、收藏并播放你的音乐。",
               "icon": "/assets/favicon_1798186174224.ico",
               "useDefaultIcon": true,
+              "enabled": true
+            },
+            {
+              "id": "7_11",
+              "title": "1Music",
+              "href": "https://1music.cc/zh-CN",
+              "description": "免费高品质音乐下载站，支持 FLAC 无损与 MP3 格式，另提供 WebDAV 上传等扩展用法。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "7_12",
+              "title": "music-dl",
+              "href": "https://music.zkkp.nyc.mn",
+              "description": "聚合各平台音乐搜索的在线工具，按关键词跨平台检索歌曲并提供下载解析入口。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "7_13",
+              "title": "FLAC Downloader",
+              "href": "https://flacdownloader.com",
+              "description": "专注 FLAC 无损与 MP3 格式的音乐检索下载站，可按歌名或歌手查找并直接下载音频文件。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "7_14",
+              "title": "GD 音乐台",
+              "href": "https://music.gdstudio.xyz",
+              "description": "多平台音乐搜索与下载聚合站，按平台与关键词找歌并提供音源下载。",
+              "icon": "",
               "enabled": true
             }
           ]
@@ -3114,6 +3218,14 @@
               "description": "专门收录GitHub上免费开源软件，支持 Android、iOS、Windows、macOS、Linux，连自托管项目都能找。\n直接按系统、分类搜索，查看软件截图、版本、Star 数，一键跳转官方 GitHub Releases 下载。",
               "icon": "/assets/favicon_1798186482473.svg",
               "useDefaultIcon": true,
+              "enabled": true
+            },
+            {
+              "id": "20_16",
+              "title": "RustyFiles",
+              "href": "https://rustyfiles.com",
+              "description": "适用于 Windows 与 macOS 的高性能文件管理器，旨在替代系统文件资源管理器；列表、图标、缩略图、右键菜单及文件操作均在界面线程运行，网络共享慢或文件夹大也不易冻结。",
+              "icon": "",
               "enabled": true
             }
           ]
