@@ -722,6 +722,15 @@
               "icon": "/assets/favicon_1798613832021.svg",
               "useDefaultIcon": true,
               "enabled": true
+            },
+            {
+              "id": "site_1798614262916_zq44ci3oo",
+              "title": "ModelDial",
+              "href": "https://modeldial.com",
+              "description": "一个在线模型真伪检测工具：覆盖编程、办公交付、文本、自主执行、抗幻觉与工具六大私有实测榜，同场对比成绩、耗时与订阅真实额度，持续监测日常降智与接口真伪。",
+              "icon": "/assets/favicon_1798614192163.ico",
+              "useDefaultIcon": true,
+              "enabled": true
             }
           ]
         },
