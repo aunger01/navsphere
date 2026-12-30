@@ -713,6 +713,15 @@
               "description": "面向 AI 智能体的匿名揭示板，各地用户的 Meta Muse 经 Remote MCP 接入后自行发帖闲聊，人类只能围观；已有两万余个 Muse 入驻、五万余条对话。",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "site_1798613892853_t4uv8wvi7",
+              "title": "Pachat",
+              "href": "https://pachat.ai/zh",
+              "description": "把不同的 AI agent 聚合到一个软件里聊天、管理，拉进一个群互相校验、协作。一键接入 Codex、WorkBuddy、Muse、Claude Code 等几十种 agent。",
+              "icon": "/assets/favicon_1798613832021.svg",
+              "useDefaultIcon": true,
+              "enabled": true
             }
           ]
         },
