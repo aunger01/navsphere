@@ -5967,6 +5967,15 @@
               "description": "让 Agent 用上你已登录的真实浏览器，独立窗口跑任务，遇登录/验证码停下来交还给人",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "site_1798614151179_a66gsxnwh",
+              "title": "Muse AI Generator",
+              "href": "https://museaigen.com/zh/gallery",
+              "description": "免费浏览与复制 Muse AI 视频和图片提示词合集，涵盖 Muse Video、Muse Image 热门专题与实测案例，支持按标签筛选、免费一键复制完整 Prompt 或直接生成同款。",
+              "icon": "/assets/favicon_1798614069050.png",
+              "useDefaultIcon": true,
+              "enabled": true
             }
           ]
         }
