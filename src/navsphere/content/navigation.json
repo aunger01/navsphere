@@ -8260,6 +8260,15 @@
               "description": "汇总中国官方干部人事变动信息的查询站，按任职、任前公示、被查、处分分栏，每条附原任职务、履历与原文出处，并以关系图呈现共事网络，每日更新。",
               "icon": "",
               "enabled": true
+            },
+            {
+              "id": "site_1798614029185_lbwbp4wwm",
+              "title": "香港口岸通",
+              "href": "https://www.sb.gov.hk/chi/bwt/status.html?type=outbound",
+              "description": "香港保安局推出「口岸通」2.0。除了各大陆路口岸的预计排队时间，还能查看现场实时图片！每5分钟更新，AI辅助估算排队时间，每15分钟更新，红黄绿灯显示拥挤程度，不用下载APP，打开网页就能查。",
+              "icon": "/assets/favicon_1798613910351.png",
+              "useDefaultIcon": true,
+              "enabled": true
             }
           ]
         },
