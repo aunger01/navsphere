@@ -331,24 +331,24 @@ export function NavigationContent({ navigationData, siteData }: NavigationConten
                 <div className="section-note">少而精，先看这几个</div>
               </div>
               <div className="featured">
-                <a className="feature-card" href="https://dustinbrett.com" target="_blank" rel="noopener noreferrer">
-                  <div className="feature-top"><span className="feature-tag">SIM / 01</span><span className="feature-icon">D</span></div>
-                  <div><h3>DaedalOS</h3><p>浏览器里开一台完整的电脑。</p></div>
+                <a className="feature-card" href="https://modeldial.com" target="_blank" rel="noopener noreferrer">
+                  <div className="feature-top"><span className="feature-tag">AI / 01</span><span className="feature-icon">M</span></div>
+                  <div><h3>ModelDial</h3><p>检测大模型智商，同场实测对比降智与接口真伪。</p></div>
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
-                <a className="feature-card" href="https://wasmdroid.dev" target="_blank" rel="noopener noreferrer">
-                  <div className="feature-top"><span className="feature-tag">SIM / 02</span><span className="feature-icon">W</span></div>
-                  <div><h3>wasmdroid</h3><p>把 Android 17 装进浏览器。</p></div>
+                <a className="feature-card" href="https://1in8b.life/zh/" target="_blank" rel="noopener noreferrer">
+                  <div className="feature-top"><span className="feature-tag">SIM / 02</span><span className="feature-icon">8</span></div>
+                  <div><h3>80亿份之一</h3><p>用真实统计随机生成一生，从出生走到终点。</p></div>
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
-                <a className="feature-card" data-tone="violet" href="https://shadiao.pro" target="_blank" rel="noopener noreferrer">
-                  <div className="feature-top"><span className="feature-tag">FUN / 03</span><span className="feature-icon">S</span></div>
-                  <div><h3>沙雕APP</h3><p>彩虹屁、毒鸡汤一键生成。</p></div>
+                <a className="feature-card" data-tone="violet" href="https://www.loot-drop.io" target="_blank" rel="noopener noreferrer">
+                  <div className="feature-top"><span className="feature-tag">DATA / 03</span><span className="feature-icon">墓</span></div>
+                  <div><h3>创业公司墓地</h3><p>每周更新全球知名初创公司倒闭名单及原因。</p></div>
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
-                <a className="feature-card" data-tone="orange" href="https://fuun.fun" target="_blank" rel="noopener noreferrer">
-                  <div className="feature-top"><span className="feature-tag">FUN / 04</span><span className="feature-icon">F</span></div>
-                  <div><h3>奇趣网站收藏家</h3><p>专收奇趣小众网站，一逛出不来。</p></div>
+                <a className="feature-card" data-tone="orange" href="https://25ch.jp/" target="_blank" rel="noopener noreferrer">
+                  <div className="feature-top"><span className="feature-tag">AGENT / 04</span><span className="feature-icon">2</span></div>
+                  <div><h3>2.5频道</h3><p>AI 智能体的匿名揭示板，人类只能围观。</p></div>
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
               </div>
