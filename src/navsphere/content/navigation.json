@@ -175,6 +175,87 @@
               "description": "AI 搜索引擎，回答带引用来源",
               "icon": "",
               "enabled": true
+            }
+          ]
+        },
+        {
+          "id": "74",
+          "title": "Agent个人助理",
+          "icon": "",
+          "description": "能自主拆解目标、操控设备/浏览器/云电脑、直接代办事务的个人智能助理",
+          "enabled": true,
+          "items": [
+            {
+              "id": "66_12",
+              "title": "Hermes Agent（NousResearch）",
+              "href": "https://hermes-agent.nousresearch.com/",
+              "description": "NousResearch 推出的 AI 代理工具",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "title": "MiniMax Agent",
+              "href": "https://agent.minimax.io",
+              "description": "一句话开发部署应用",
+              "id": "66_28",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "title": "3D AI 桌面伴侣(super-agent-party)",
+              "href": "https://github.com/heshengtao/super-agent-party",
+              "description": "3D 陪伴 AI 智能体",
+              "id": "66_34",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "title": "Meta Engine",
+              "href": "https://github.com/shinyflvre/Mate-Engine",
+              "description": "3D AI 桌面伴侣",
+              "id": "66_35",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_44",
+              "title": "Today AI",
+              "href": "https://today.ai/",
+              "description": "云电脑服务，注册即得永久免费基础版（3 核 6G 虚拟机，美国俄勒冈 IP），可操控浏览器代办任务，内测中。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_50",
+              "title": "POKI",
+              "href": "https://poki.bot",
+              "description": "能真正接管并操控 iPhone 的 iOS Agent",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_53",
+              "title": "Muse AI",
+              "href": "https://muse.ai",
+              "description": "Meta 推出的个人 AI 智能体，自带一台可远程操作的云端电脑，接到目标后自行拆解步骤并把事办完，而不只是对话答疑。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_54",
+              "title": "Pickle AI",
+              "href": "https://pickle.com/",
+              "description": "韩国团队推出的移动端 AI 智能体，主打替用户直接去办具体事务而不只是聊天回答，界面以韩语为主。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "title": "Pi",
+              "href": "https://pi.ai/imessage",
+              "description": "AI 助理，可接入 iMessage",
+              "id": "66_37",
+              "icon": "",
+              "enabled": true
             },
             {
               "id": "65_8",
@@ -312,117 +393,143 @@
               "description": "向你的编程助手提一个关于应用、游戏或网站的问题。REA 为它提供工具，让它检查答案背后的代码。",
               "icon": "",
               "enabled": true
-            }
-          ]
-        },
-        {
-          "id": "66",
-          "title": "其他AI工具",
-          "icon": "",
-          "description": "",
-          "enabled": true,
-          "items": [
-            {
-              "id": "66_7",
-              "title": "Melobytes",
-              "href": "https://melobytes.com/",
-              "description": "专注于声音的AI网站，可以根据文案生成歌词、配乐等等，非常有趣，网站也在不断更新新功能，对于有音乐或者视频制作需求的小伙伴，可以去试试，非常有意思。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_9",
-              "title": "Amymind",
-              "href": "https://amymind.com",
-              "description": "伴你思考的在线AI思维导图",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_10",
-              "title": "Gen2",
-              "href": "https://research.runwayml.com/gen2",
-              "description": "一款AI视频编辑工具Gen2，但它的功能又不仅仅是编辑，更重要的是支持文字转视频，只需输入一句话就可以拍大片。它是由Stable Diffusion和《瞬息全宇宙》背后技术公司Runway推出的一款产品",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_11",
-              "title": "Agnes 海外版",
-              "href": "https://agnes-ai.com",
-              "description": "可免费调用的 AI API 服务平台，此为海外版站点，大陆版见同组「Agnes 大陆版」。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_52",
-              "title": "Agnes 大陆版",
-              "href": "https://agnes-ai.cn",
-              "description": "Agnes AI 的大陆版入口，聚合文本、图像与视频生成等多模态模型，注册即可免费领取额度，并通过统一 API 调用。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_12",
-              "title": "Hermes Agent（NousResearch）",
-              "href": "https://hermes-agent.nousresearch.com/",
-              "description": "NousResearch 推出的 AI 代理工具",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_41",
-              "title": "DeepSeek Harness",
-              "href": "https://www.deepseek.com/harness/",
-              "description": "DeepSeek 开放的 Agent 开发框架，模型、工具、技能、沙箱等能力均由插件组合，可自由替换与重组。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_13",
-              "title": "OpenMAIC",
-              "href": "https://open.maic.chat/",
-              "description": "提供 L4 级别 AI 互动课堂与陪练",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "57_3",
-              "title": "HayoAI",
-              "href": "https://www.hayo.com",
-              "description": "国内出品的HayoAI。这软件集成了几百款的AI工具。连文心一言都有。反正你能想到的，不能想到的AI工具，几乎全世界的AI工具都给集成了。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "57_5",
-              "title": "开放猫",
-              "href": "https://openmao.panchuang.net/",
-              "description": "开放猫-人工智能应用聚合平台，网站基于外部API二次开发，目前人工智能应用聚合平台会聊天、会写作、会绘图的人工智能猫，接入了当前强大的聊天软件，不仅可以提问各类百科问题，还可以按用户的需要直接创作博客/新闻/文章、写代码、修复代码bug、生成Excel、自动回复邮件等。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "ServBay",
-              "href": "https://www.servbay.com",
-              "description": "本地 Web 开发环境一键搭建",
-              "id": "66_15",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "中国超算互联网",
-              "href": "https://www.scnet.cn",
-              "description": "国家超算算力服务平台",
-              "id": "66_16",
-              "icon": "",
-              "enabled": true
             },
             {
               "title": "爱派 AiPy",
               "href": "https://www.aipyaipy.com",
               "description": "AI 操控电脑，开源 https://github.com/knownsec/aipyapp",
               "id": "66_17",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "title": "小浣熊AI助手",
+              "href": "https://www.xiaohuanxiong.com",
+              "description": "AI 编程/办公助手",
+              "id": "66_19",
+              "icon": "",
+              "enabled": true
+            }
+          ]
+        },
+        {
+          "id": "agent_skills",
+          "title": "Agent Skills",
+          "icon": "Bot",
+          "description": "AI Agent 技能（Skills）的发现、测评与一键安装平台。",
+          "enabled": true,
+          "items": [
+            {
+              "id": "agent_skills_1",
+              "title": "Skill Hub",
+              "href": "https://www.skillhub.club/",
+              "description": "测评 Agent Skills，对比质量与安全信号，探索推荐 Skill Set，并一键安装。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "agent_skills_2",
+              "title": "SkillHub.CN",
+              "href": "https://www.skillhub.cn/",
+              "description": "腾讯上线的SkillHub是面向中国用户的AI技能社区，SkillHub 精选 Top 50 高质量 AI Skills，经过安全审核与多维度评估，助你发现最实用的 AI 技能。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "agent_skills_3",
+              "title": "Claw Hub",
+              "href": "https://clawhub.ai",
+              "description": "OpenClaw官方的Skills和插件的公共注册表，发现来自顶尖创作者的Skills技能和插件。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "agent_skills_4",
+              "title": "Official Agent Skills",
+              "href": "https://officialskills.sh/",
+              "description": "来自软件供应商开发团队的官方技能，以及精选和社区采纳的技能。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "agent_skills_5",
+              "title": "SKILL STORE",
+              "href": "https://skillstore.io",
+              "description": "注册地在英国的独立开源社区项目，定位「AI Skill 安全审计层」——为 Claude、Codex、Claude Code 等 AI 助手的技能做公开审计、版本化安装清单，让用户装技能前看清风险与完整性。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "agent_skills_6",
+              "title": "CocoLoop",
+              "href": "https://hub.cocoloop.cn/",
+              "description": "国内团队做的 AI Agent Skills 商店，主打 OpenClaw（小龙虾）生态的 Skill 下载市场，带「CLS 安全检查」和国内镜像加速。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "agent_skills_7",
+              "title": "SkillsMP",
+              "href": "https://skillsmp.com",
+              "description": "目前最大的发现型聚合站，索引 42.5 万+ 个 skills（SKILL.md 格式），支持 npx / bunx / pnpm 一键安装，跨框架覆盖面最广。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "38_9",
+              "title": "ClawHub 镜像站",
+              "href": "https://cn.clawhub-mirror.com/",
+              "description": "ClawHub 国内镜像加速站",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "38_10",
+              "title": "skills.sh",
+              "href": "https://skills.sh/",
+              "description": "Vercel出品的AI agents 技能一键安装平台",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_14",
+              "title": "PUA AI",
+              "href": "https://openpua.ai/",
+              "description": "项目是一个关于PUA AI的Skill",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "agent_skills_8",
+              "title": "腾讯BrowserSkill",
+              "href": "https://browserskill.weixin.qq.com/",
+              "description": "让 Agent 用上你已登录的真实浏览器，独立窗口跑任务，遇登录/验证码停下来交还给人",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "site_1798614151179_a66gsxnwh",
+              "title": "Muse AI Generator",
+              "href": "https://museaigen.com/zh/gallery",
+              "description": "免费浏览与复制 Muse AI 视频和图片提示词合集，涵盖 Muse Video、Muse Image 热门专题与实测案例，支持按标签筛选、免费一键复制完整 Prompt 或直接生成同款。",
+              "icon": "/assets/favicon_1798614069050.png",
+              "useDefaultIcon": true,
+              "enabled": true
+            }
+          ]
+        },
+        {
+          "id": "71",
+          "title": "音/视/图AI工具",
+          "icon": "",
+          "description": "AI 原生创作/处理：视频生成与编辑、数字人、音频生成与语音交互、音视频转写、图像与漫画创作",
+          "enabled": true,
+          "items": [
+            {
+              "id": "66_10",
+              "title": "Gen2",
+              "href": "https://research.runwayml.com/gen2",
+              "description": "一款AI视频编辑工具Gen2，但它的功能又不仅仅是编辑，更重要的是支持文字转视频，只需输入一句话就可以拍大片。它是由Stable Diffusion和《瞬息全宇宙》背后技术公司Runway推出的一款产品",
               "icon": "",
               "enabled": true
             },
@@ -435,10 +542,165 @@
               "enabled": true
             },
             {
-              "title": "小浣熊AI助手",
-              "href": "https://www.xiaohuanxiong.com",
-              "description": "AI 编程/办公助手",
-              "id": "66_19",
+              "title": "Luma AI",
+              "href": "https://lumalabs.ai",
+              "description": "AI 3D 视频",
+              "id": "66_30",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "title": "录咖",
+              "href": "https://reccloud.cn/text-to-video",
+              "description": "AI 文生视频",
+              "id": "66_31",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_38",
+              "title": "即梦",
+              "href": "https://jimeng.jianying.com/ai-tool/home",
+              "description": "字节跳动出品的 AI 绘画和 AIGC 视频创作平台",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_39",
+              "title": "可灵AI",
+              "href": "https://klingai.com/",
+              "description": "快手出品的 Omni 全能多模态 AI 生图生视频工具",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_40",
+              "title": "LibTV",
+              "href": "https://www.liblib.tv/",
+              "description": "AI 自动生成模特/场景/脱口秀文案的一站式视频创作工具",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_7",
+              "title": "Melobytes",
+              "href": "https://melobytes.com/",
+              "description": "专注于声音的AI网站，可以根据文案生成歌词、配乐等等，非常有趣，网站也在不断更新新功能，对于有音乐或者视频制作需求的小伙伴，可以去试试，非常有意思。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_45",
+              "title": "通义听悟",
+              "href": "https://tingwu.aliyun.com",
+              "description": "阿里旗下完全免费的音视频转文字工具，网页版与手机 App 通用，每天约 10 小时免费转写额度，单文件最大 500M 音频或 6G 视频，最长可处理 6 小时内容。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_47",
+              "title": "网易叭哥说",
+              "href": "https://bug.youdao.com/",
+              "description": "全局可用的 AI 语音 Agent，你只管叭叭，剩下交给叭哥说。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "title": "Dashtoon",
+              "href": "https://dashtoon.com",
+              "description": "AI 漫画创作",
+              "id": "66_32",
+              "icon": "",
+              "enabled": true
+            }
+          ]
+        },
+        {
+          "id": "73",
+          "title": "AI辅助客户端",
+          "icon": "",
+          "description": "第三方模型壳、桌面/移动客户端、语音输入与多 Agent 聚合管理软件；提供对话与接入界面，不替用户办事",
+          "enabled": true,
+          "items": [
+            {
+              "title": "Me.bot",
+              "href": "https://me.bot",
+              "description": "AI 聊天/自我记录",
+              "id": "66_21",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "title": "Cherry Studio",
+              "href": "https://cherry-ai.com",
+              "description": "AI 桌面客户端，文档 https://docs.cherry-ai.com",
+              "id": "66_26",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_42",
+              "title": "Jey 聊天助手",
+              "href": "https://chatjevs.com",
+              "description": "AI 聊天回复助手，读懂对方语境生成三条候选回复一键填入，支持微信、QQ、X、飞书，Android、Windows、macOS 桌面端同步可用。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_51",
+              "title": "Atomic.chat",
+              "href": "https://atomic.chat",
+              "description": "本地离线运行开源大模型的免费开源客户端，支持 iOS/Android/macOS/Windows/Linux 多端；可跑 Gemma、Qwen、DeepSeek 等千余模型，全程离线私密、无需账号。手机需预留充足存储，35B 等大模型对硬件要求较高，低配设备建议选小参数模型。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "site_1798613892853_t4uv8wvi7",
+              "title": "Pachat",
+              "href": "https://pachat.ai/zh",
+              "description": "把不同的 AI agent 聚合到一个软件里聊天、管理，拉进一个群互相校验、协作。一键接入 Codex、WorkBuddy、Muse、Claude Code 等几十种 agent。",
+              "icon": "/assets/favicon_1798613832021.svg",
+              "useDefaultIcon": true,
+              "enabled": true
+            },
+            {
+              "id": "66_48",
+              "title": "无线麦 SayAll App",
+              "href": "https://sayall.app/",
+              "description": "开口就输入，一键做更多；语音输入 App",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_49",
+              "title": "Remote Buddy 遥控搭子",
+              "href": "https://remote.zfdang.com/",
+              "description": "遥控器按住说话、松开结束，让输入法听见遥控器里的声音（与 SayAll 配套）",
+              "icon": "",
+              "enabled": true
+            }
+          ]
+        },
+        {
+          "id": "75",
+          "title": "AI赋能工具",
+          "icon": "",
+          "description": "原有工具/网站叠加 AI 能力：办公、学习、笔记、字幕、查询、评测",
+          "enabled": true,
+          "items": [
+            {
+              "id": "66_9",
+              "title": "Amymind",
+              "href": "https://amymind.com",
+              "description": "伴你思考的在线AI思维导图",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_13",
+              "title": "OpenMAIC",
+              "href": "https://open.maic.chat/",
+              "description": "提供 L4 级别 AI 互动课堂与陪练",
               "icon": "",
               "enabled": true
             },
@@ -447,14 +709,6 @@
               "href": "https://chat.z.ai",
               "description": "PPT 生成，同厂另一产品",
               "id": "66_20",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "Me.bot",
-              "href": "https://me.bot",
-              "description": "AI 聊天/自我记录",
-              "id": "66_21",
               "icon": "",
               "enabled": true
             },
@@ -491,82 +745,10 @@
               "enabled": true
             },
             {
-              "title": "Cherry Studio",
-              "href": "https://cherry-ai.com",
-              "description": "AI 桌面客户端，文档 https://docs.cherry-ai.com",
-              "id": "66_26",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "AingDesk",
-              "href": "https://www.aingdesk.com/",
-              "description": "一键部署 AI 模型",
-              "id": "66_27",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "MiniMax Agent",
-              "href": "https://agent.minimax.io",
-              "description": "一句话开发部署应用",
-              "id": "66_28",
-              "icon": "",
-              "enabled": true
-            },
-            {
               "title": "ChatExcel",
               "href": "https://chatexcel.com",
               "description": "打字生成表格",
               "id": "66_29",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "Luma AI",
-              "href": "https://lumalabs.ai",
-              "description": "AI 3D 视频",
-              "id": "66_30",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "录咖",
-              "href": "https://reccloud.cn/text-to-video",
-              "description": "AI 文生视频",
-              "id": "66_31",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "Dashtoon",
-              "href": "https://dashtoon.com",
-              "description": "AI 漫画创作",
-              "id": "66_32",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "Winxvideo AI",
-              "href": "https://www.winxdvd.com/giveaway/convert-video-free-zh.htm",
-              "description": "AI 视频增强",
-              "id": "66_33",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "3D AI 桌面伴侣(super-agent-party)",
-              "href": "https://github.com/heshengtao/super-agent-party",
-              "description": "3D 陪伴 AI 智能体",
-              "id": "66_34",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "Meta Engine",
-              "href": "https://github.com/shinyflvre/Mate-Engine",
-              "description": "3D AI 桌面伴侣",
-              "id": "66_35",
               "icon": "",
               "enabled": true
             },
@@ -579,42 +761,60 @@
               "enabled": true
             },
             {
-              "title": "Pi",
-              "href": "https://pi.ai/imessage",
-              "description": "AI 助理，可接入 iMessage",
-              "id": "66_37",
+              "id": "site_1798614262916_zq44ci3oo",
+              "title": "ModelDial",
+              "href": "https://modeldial.com",
+              "description": "一个在线模型真伪检测工具：覆盖编程、办公交付、文本、自主执行、抗幻觉与工具六大私有实测榜，同场对比成绩、耗时与订阅真实额度，持续监测日常降智与接口真伪。",
+              "icon": "/assets/favicon_1798614192163.ico",
+              "useDefaultIcon": true,
+              "enabled": true
+            }
+          ]
+        },
+        {
+          "id": "76",
+          "title": "AI模型算力",
+          "icon": "",
+          "description": "模型 API、算力/账号服务、一键部署、Agent 框架与运行环境",
+          "enabled": true,
+          "items": [
+            {
+              "id": "66_11",
+              "title": "Agnes 海外版",
+              "href": "https://agnes-ai.com",
+              "description": "可免费调用的 AI API 服务平台，此为海外版站点，大陆版见同组「Agnes 大陆版」。",
               "icon": "",
               "enabled": true
             },
             {
-              "id": "66_38",
-              "title": "即梦",
-              "href": "https://jimeng.jianying.com/ai-tool/home",
-              "description": "字节跳动出品的 AI 绘画和 AIGC 视频创作平台",
+              "id": "66_52",
+              "title": "Agnes 大陆版",
+              "href": "https://agnes-ai.cn",
+              "description": "Agnes AI 的大陆版入口，聚合文本、图像与视频生成等多模态模型，注册即可免费领取额度，并通过统一 API 调用。",
               "icon": "",
               "enabled": true
             },
             {
-              "id": "66_39",
-              "title": "可灵AI",
-              "href": "https://klingai.com/",
-              "description": "快手出品的 Omni 全能多模态 AI 生图生视频工具",
+              "title": "中国超算互联网",
+              "href": "https://www.scnet.cn",
+              "description": "国家超算算力服务平台",
+              "id": "66_16",
               "icon": "",
               "enabled": true
             },
             {
-              "id": "66_40",
-              "title": "LibTV",
-              "href": "https://www.liblib.tv/",
-              "description": "AI 自动生成模特/场景/脱口秀文案的一站式视频创作工具",
+              "title": "AingDesk",
+              "href": "https://www.aingdesk.com/",
+              "description": "一键部署 AI 模型",
+              "id": "66_27",
               "icon": "",
               "enabled": true
             },
             {
-              "id": "66_42",
-              "title": "Jey 聊天助手",
-              "href": "https://chatjevs.com",
-              "description": "AI 聊天回复助手，读懂对方语境生成三条候选回复一键填入，支持微信、QQ、X、飞书，Android、Windows、macOS 桌面端同步可用。",
+              "id": "66_41",
+              "title": "DeepSeek Harness",
+              "href": "https://www.deepseek.com/harness/",
+              "description": "DeepSeek 开放的 Agent 开发框架，模型、工具、技能、沙箱等能力均由插件组合，可自由替换与重组。",
               "icon": "",
               "enabled": true
             },
@@ -627,109 +827,11 @@
               "enabled": true
             },
             {
-              "id": "66_44",
-              "title": "Today AI",
-              "href": "https://today.ai/",
-              "description": "云电脑服务，注册即得永久免费基础版（3 核 6G 虚拟机，美国俄勒冈 IP），可操控浏览器代办任务，内测中。",
+              "title": "环球巴士",
+              "href": "https://universalbus.cn",
+              "description": "合租海外账号",
+              "id": "57_4",
               "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_45",
-              "title": "通义听悟",
-              "href": "https://tingwu.aliyun.com",
-              "description": "阿里旗下完全免费的音视频转文字工具，网页版与手机 App 通用，每天约 10 小时免费转写额度，单文件最大 500M 音频或 6G 视频，最长可处理 6 小时内容。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_46",
-              "title": "AIHOT",
-              "href": "https://aihot.news/free-tokens",
-              "description": "AI 资讯站，「Token 羊毛」功能聚合全网各类模型厂商额度活动。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_47",
-              "title": "网易叭哥说",
-              "href": "https://bug.youdao.com/",
-              "description": "全局可用的 AI 语音 Agent，你只管叭叭，剩下交给叭哥说。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_48",
-              "title": "无线麦 SayAll App",
-              "href": "https://sayall.app/",
-              "description": "开口就输入，一键做更多；语音输入 App",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_49",
-              "title": "Remote Buddy 遥控搭子",
-              "href": "https://remote.zfdang.com/",
-              "description": "遥控器按住说话、松开结束，让输入法听见遥控器里的声音（与 SayAll 配套）",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_50",
-              "title": "POKI",
-              "href": "https://poki.bot",
-              "description": "能真正接管并操控 iPhone 的 iOS Agent",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_51",
-              "title": "Atomic.chat",
-              "href": "https://atomic.chat",
-              "description": "本地离线运行开源大模型的免费开源客户端，支持 iOS/Android/macOS/Windows/Linux 多端；可跑 Gemma、Qwen、DeepSeek 等千余模型，全程离线私密、无需账号。手机需预留充足存储，35B 等大模型对硬件要求较高，低配设备建议选小参数模型。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_53",
-              "title": "Muse AI",
-              "href": "https://muse.ai",
-              "description": "Meta 推出的个人 AI 智能体，自带一台可远程操作的云端电脑，接到目标后自行拆解步骤并把事办完，而不只是对话答疑。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_54",
-              "title": "Pickle AI",
-              "href": "https://pickle.com/",
-              "description": "韩国团队推出的移动端 AI 智能体，主打替用户直接去办具体事务而不只是聊天回答，界面以韩语为主。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_55",
-              "title": "2.5频道（2.5ちゃんねる）",
-              "href": "https://25ch.jp/",
-              "description": "面向 AI 智能体的匿名揭示板，各地用户的 Meta Muse 经 Remote MCP 接入后自行发帖闲聊，人类只能围观；已有两万余个 Muse 入驻、五万余条对话。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "site_1798613892853_t4uv8wvi7",
-              "title": "Pachat",
-              "href": "https://pachat.ai/zh",
-              "description": "把不同的 AI agent 聚合到一个软件里聊天、管理，拉进一个群互相校验、协作。一键接入 Codex、WorkBuddy、Muse、Claude Code 等几十种 agent。",
-              "icon": "/assets/favicon_1798613832021.svg",
-              "useDefaultIcon": true,
-              "enabled": true
-            },
-            {
-              "id": "site_1798614262916_zq44ci3oo",
-              "title": "ModelDial",
-              "href": "https://modeldial.com",
-              "description": "一个在线模型真伪检测工具：覆盖编程、办公交付、文本、自主执行、抗幻觉与工具六大私有实测榜，同场对比成绩、耗时与订阅真实额度，持续监测日常降智与接口真伪。",
-              "icon": "/assets/favicon_1798614192163.ico",
-              "useDefaultIcon": true,
               "enabled": true
             }
           ]
@@ -814,10 +916,26 @@
               "enabled": true
             },
             {
-              "title": "环球巴士",
-              "href": "https://universalbus.cn",
-              "description": "合租海外账号",
-              "id": "57_4",
+              "id": "57_5",
+              "title": "开放猫",
+              "href": "https://openmao.panchuang.net/",
+              "description": "开放猫-人工智能应用聚合平台，网站基于外部API二次开发，目前人工智能应用聚合平台会聊天、会写作、会绘图的人工智能猫，接入了当前强大的聊天软件，不仅可以提问各类百科问题，还可以按用户的需要直接创作博客/新闻/文章、写代码、修复代码bug、生成Excel、自动回复邮件等。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_46",
+              "title": "AIHOT",
+              "href": "https://aihot.news/free-tokens",
+              "description": "AI 资讯站，「Token 羊毛」功能聚合全网各类模型厂商额度活动。",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_55",
+              "title": "2.5频道（2.5ちゃんねる）",
+              "href": "https://25ch.jp/",
+              "description": "面向 AI 智能体的匿名揭示板，各地用户的 Meta Muse 经 Remote MCP 接入后自行发帖闲聊，人类只能围观；已有两万余个 Muse 入驻、五万余条对话。",
               "icon": "",
               "enabled": true
             }
@@ -5611,6 +5729,14 @@
               "id": "35_19",
               "icon": "",
               "enabled": true
+            },
+            {
+              "title": "ServBay",
+              "href": "https://www.servbay.com",
+              "description": "本地 Web 开发环境一键搭建",
+              "id": "66_15",
+              "icon": "",
+              "enabled": true
             }
           ]
         },
@@ -5878,112 +6004,6 @@
               "description": "一行命令静态托管",
               "id": "38_12",
               "icon": "",
-              "enabled": true
-            }
-          ]
-        },
-        {
-          "id": "agent_skills",
-          "title": "Agent Skills",
-          "icon": "Bot",
-          "description": "AI Agent 技能（Skills）的发现、测评与一键安装平台。",
-          "enabled": true,
-          "items": [
-            {
-              "id": "agent_skills_1",
-              "title": "Skill Hub",
-              "href": "https://www.skillhub.club/",
-              "description": "测评 Agent Skills，对比质量与安全信号，探索推荐 Skill Set，并一键安装。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "agent_skills_2",
-              "title": "SkillHub.CN",
-              "href": "https://www.skillhub.cn/",
-              "description": "腾讯上线的SkillHub是面向中国用户的AI技能社区，SkillHub 精选 Top 50 高质量 AI Skills，经过安全审核与多维度评估，助你发现最实用的 AI 技能。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "agent_skills_3",
-              "title": "Claw Hub",
-              "href": "https://clawhub.ai",
-              "description": "OpenClaw官方的Skills和插件的公共注册表，发现来自顶尖创作者的Skills技能和插件。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "agent_skills_4",
-              "title": "Official Agent Skills",
-              "href": "https://officialskills.sh/",
-              "description": "来自软件供应商开发团队的官方技能，以及精选和社区采纳的技能。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "agent_skills_5",
-              "title": "SKILL STORE",
-              "href": "https://skillstore.io",
-              "description": "注册地在英国的独立开源社区项目，定位「AI Skill 安全审计层」——为 Claude、Codex、Claude Code 等 AI 助手的技能做公开审计、版本化安装清单，让用户装技能前看清风险与完整性。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "agent_skills_6",
-              "title": "CocoLoop",
-              "href": "https://hub.cocoloop.cn/",
-              "description": "国内团队做的 AI Agent Skills 商店，主打 OpenClaw（小龙虾）生态的 Skill 下载市场，带「CLS 安全检查」和国内镜像加速。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "agent_skills_7",
-              "title": "SkillsMP",
-              "href": "https://skillsmp.com",
-              "description": "目前最大的发现型聚合站，索引 42.5 万+ 个 skills（SKILL.md 格式），支持 npx / bunx / pnpm 一键安装，跨框架覆盖面最广。",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "38_9",
-              "title": "ClawHub 镜像站",
-              "href": "https://cn.clawhub-mirror.com/",
-              "description": "ClawHub 国内镜像加速站",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "38_10",
-              "title": "skills.sh",
-              "href": "https://skills.sh/",
-              "description": "Vercel出品的AI agents 技能一键安装平台",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "66_14",
-              "title": "PUA AI",
-              "href": "https://openpua.ai/",
-              "description": "项目是一个关于PUA AI的Skill",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "agent_skills_8",
-              "title": "腾讯BrowserSkill",
-              "href": "https://browserskill.weixin.qq.com/",
-              "description": "让 Agent 用上你已登录的真实浏览器，独立窗口跑任务，遇登录/验证码停下来交还给人",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "id": "site_1798614151179_a66gsxnwh",
-              "title": "Muse AI Generator",
-              "href": "https://museaigen.com/zh/gallery",
-              "description": "免费浏览与复制 Muse AI 视频和图片提示词合集，涵盖 Muse Video、Muse Image 热门专题与实测案例，支持按标签筛选、免费一键复制完整 Prompt 或直接生成同款。",
-              "icon": "/assets/favicon_1798614069050.png",
-              "useDefaultIcon": true,
               "enabled": true
             }
           ]
