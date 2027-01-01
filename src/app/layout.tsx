@@ -34,6 +34,12 @@ export default function RootLayout({
   return (
     <html lang="zh-CN" suppressHydrationWarning className={inter.variable}>
       <head>
+        {/* 皮肤偏好在首屏渲染前同步恢复，避免闪烁；默认科技皮肤不动 */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var s=localStorage.getItem('aunger-navsphere-skin');if(s==='fresh'||s==='tech')document.documentElement.setAttribute('data-skin',s);}catch(e){}})();`,
+          }}
+        />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         {/* Google Analytics */}
         {gaId && (

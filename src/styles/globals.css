@@ -1070,3 +1070,227 @@
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
+/* ============================================================
+   附加皮肤：清新轻拟物（对齐 aunger01/webpage index.html）
+   - 仅在 html[data-skin="fresh"] 时生效；默认科技皮肤完全不受影响
+   - 只覆盖视觉变量与装饰，不改结构、尺寸、文案与数据
+   ============================================================ */
+html[data-skin="fresh"] body:has(.home-shell) {
+  --brand-bg: 0 0% 100%;
+  --brand-text: 240 11.6% 9.6%;
+}
+html[data-skin="fresh"].dark body:has(.home-shell) {
+  --brand-bg: 228 10.3% 9.6%;
+  --brand-text: 240 20% 96%;
+}
+html[data-skin="fresh"] .home-shell {
+  --brand-accent: 226 18% 42%;
+  --brand-accent-2: 220 20% 60%;
+  --brand-bg: 0 0% 100%;
+  --brand-bg-soft: 240 20% 98%;
+  --brand-panel: 0 0% 100%;
+  --brand-text: 240 11.6% 9.6%;
+  --brand-muted: 240 7.6% 37.6%;
+  --brand-line: 240 20% 93.3%;
+  --tone-0: 151 54% 89%;
+  --tone-1: 218 100% 92%;
+  --tone-2: 184 56% 88%;
+  --tone-3: 258 100% 93%;
+  --tone-4: 344 100% 93%;
+  --tone-5: 38 100% 89%;
+  background: hsl(var(--brand-bg));
+}
+/* 环境雾：替换科技皮肤的固定青绿光晕，改为 webpage 的柔和淡色雾 */
+html[data-skin="fresh"] .home-shell::before {
+  background:
+    radial-gradient(560px 420px at 14% 6%, rgba(226, 238, 255, 0.20), transparent 70%),
+    radial-gradient(520px 380px at 88% 92%, rgba(255, 236, 224, 0.16), transparent 72%);
+}
+html[data-skin="fresh"].dark .home-shell {
+  --brand-accent: 225 12% 76%;
+  --brand-accent-2: 220 16% 68%;
+  --brand-bg: 228 10.3% 9.6%;
+  --brand-bg-soft: 232 10% 16.5%;
+  --brand-panel: 231 10.7% 13.1%;
+  --brand-text: 240 20% 96%;
+  --brand-muted: 235 6.9% 56.9%;
+  --brand-line: 233 9.2% 20.8%;
+  --tone-0: 157 28% 17%;
+  --tone-1: 215 34% 20%;
+  --tone-2: 186 29% 18%;
+  --tone-3: 259 24% 22%;
+  --tone-4: 340 26% 21%;
+  --tone-5: 36 29% 19%;
+  background: hsl(var(--brand-bg));
+}
+html[data-skin="fresh"].dark .home-shell::before {
+  background:
+    radial-gradient(560px 420px at 14% 6%, rgba(88, 108, 156, 0.055), transparent 70%),
+    radial-gradient(520px 380px at 88% 92%, rgba(142, 106, 88, 0.04), transparent 72%);
+}
+/* 卡片与 Hero：去掉科技皮肤的斜切渐变、同心圆环与紫/橙角光，改轻拟物实底 */
+html[data-skin="fresh"] .home-shell .site-card,
+html[data-skin="fresh"] .home-shell .feature-card,
+html[data-skin="fresh"] .home-shell .hero {
+  border-radius: 24px;
+  border-color: hsl(var(--brand-line));
+  background: hsl(var(--brand-panel));
+  box-shadow: 0 12px 34px -18px rgba(24, 28, 48, 0.13), 0 2px 6px -2px rgba(24, 28, 48, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+html[data-skin="fresh"] .home-shell .hero::after { display: none; }
+html[data-skin="fresh"] .home-shell .feature-card:hover { border-color: hsl(var(--brand-accent)); }
+html[data-skin="fresh"] .home-shell .site-card:hover {
+  background: hsl(var(--brand-panel));
+  box-shadow: 0 16px 32px -18px rgba(24, 28, 48, 0.20), inset 0 1px 0 rgba(255, 255, 255, 0.80);
+}
+html[data-skin="fresh"].dark .home-shell .site-card,
+html[data-skin="fresh"].dark .home-shell .feature-card,
+html[data-skin="fresh"].dark .home-shell .hero {
+  box-shadow: 0 14px 34px -18px rgba(0, 0, 0, 0.55), 0 2px 6px -2px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.10);
+}
+html[data-skin="fresh"].dark .home-shell .site-card:hover {
+  box-shadow: 0 16px 32px -18px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+/* 单字图标：低饱和马卡龙渐变 + 立体高光与柔和阴影 */
+html[data-skin="fresh"] .home-shell .site-card .site-icon .site-letter {
+  border-radius: 13px;
+  border: 0;
+  background: linear-gradient(155deg, color-mix(in srgb, var(--icon-color) 55%, white), color-mix(in srgb, var(--icon-color) 78%, white));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 0 rgba(60, 70, 100, 0.06), 0 6px 12px -6px rgba(40, 46, 72, 0.22), 0 2px 4px -2px rgba(40, 46, 72, 0.08);
+  color: #3C3D47;
+}
+html[data-skin="fresh"].dark .home-shell .site-card .site-icon .site-letter {
+  background: linear-gradient(155deg, var(--icon-color), color-mix(in srgb, var(--icon-color) 82%, black));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), inset 0 -1px 0 rgba(0, 0, 0, 0.22), 0 6px 12px -6px rgba(0, 0, 0, 0.50);
+  color: #F2F2F5;
+}
+/* 胶囊按钮 / 搜索框：浅色渐变 + inset 高光 */
+html[data-skin="fresh"] .home-shell .hero-chip,
+html[data-skin="fresh"] .home-shell .top-submit-btn,
+html[data-skin="fresh"] .home-shell .cmd-search {
+  border-radius: 999px;
+  border-color: hsl(var(--brand-line));
+  background: linear-gradient(180deg, #FAFAFC, #F1F1F5);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.98), 0 5px 12px -6px rgba(30, 34, 60, 0.16), 0 1px 2px rgba(30, 34, 60, 0.06);
+}
+html[data-skin="fresh"].dark .home-shell .hero-chip,
+html[data-skin="fresh"].dark .home-shell .top-submit-btn,
+html[data-skin="fresh"].dark .home-shell .cmd-search {
+  background: linear-gradient(180deg, #2B2C34, #23242B);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 5px 12px -6px rgba(0, 0, 0, 0.45);
+}
+/* 侧栏：收敛科技皮肤青绿发光、毛玻璃与青绿选中态，对齐 webpage 纯色柔灰 */
+html[data-skin="fresh"] .home-shell .nav-sidebar {
+  background: hsl(var(--brand-bg));
+  border-right-color: hsl(var(--brand-line));
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+html[data-skin="fresh"] .home-shell .nav-sidebar .nav-item:hover,
+html[data-skin="fresh"] .home-shell .nav-sidebar .nav-item-active {
+  background: hsl(var(--brand-bg-soft));
+  border-color: hsl(var(--brand-line));
+}
+html[data-skin="fresh"] .home-shell .nav-sidebar .nav-foot {
+  border-top-color: hsl(var(--brand-line));
+}
+html[data-skin="fresh"] .home-shell .nav-sidebar .nav-brand-mark {
+  border-radius: 13px;
+  background: linear-gradient(155deg, #EDF4FF, #D9E8FF);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 6px 12px -6px rgba(40, 46, 72, 0.22);
+}
+html[data-skin="fresh"] .home-shell .nav-sidebar .nav-brand-mark img {
+  filter: none;
+}
+html[data-skin="fresh"].dark .home-shell .nav-sidebar .nav-brand-mark {
+  background: linear-gradient(155deg, #263447, #1E2B3D);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 6px 12px -6px rgba(0, 0, 0, 0.50);
+}
+/* 回到顶部按钮（仅首页清新皮肤）：改 webpage 轻拟物胶囊，科技皮肤沿用原样 */
+html[data-skin="fresh"] body:has(.home-shell) button[aria-label="回到顶部"] {
+  border-radius: 999px;
+  background: linear-gradient(180deg, #FAFAFC, #F1F1F5);
+  color: #222228;
+  border-color: #E5E5EB;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.98), 0 5px 12px -6px rgba(30, 34, 60, 0.16), 0 1px 2px rgba(30, 34, 60, 0.06);
+}
+html[data-skin="fresh"].dark body:has(.home-shell) button[aria-label="回到顶部"] {
+  background: linear-gradient(180deg, #2B2C34, #23242B);
+  color: #EAEAF0;
+  border-color: #383943;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 5px 12px -6px rgba(0, 0, 0, 0.45);
+}
+
+/* 投稿入口：两套皮肤统一为纯 icon，与顶栏其它工具按钮同色（降低广告投稿诱导） */
+.home-shell .top-submit-btn {
+  width: 38px !important;
+  height: 38px !important;
+  padding: 0 !important;
+  border-color: transparent !important;
+  border-radius: 11px !important;
+  background: transparent !important;
+  color: hsl(var(--brand-muted)) !important;
+  box-shadow: none !important;
+}
+.home-shell .top-submit-btn:hover {
+  color: hsl(var(--brand-text)) !important;
+  background: hsl(var(--brand-panel)) !important;
+  border-color: color-mix(in srgb, hsl(var(--brand-line)) 26%, transparent) !important;
+}
+/* 清新皮肤：顶栏全部按钮（含明暗/换肤）统一 webpage 胶囊 hover，消除 shadcn hover:bg-accent 差异 */
+html[data-skin="fresh"] .home-shell .top-tool-btn,
+html[data-skin="fresh"] .home-shell .top-menu-btn {
+  border-radius: 11px;
+}
+html[data-skin="fresh"] .home-shell .top-tool-btn:hover,
+html[data-skin="fresh"] .home-shell .top-menu-btn:hover,
+html[data-skin="fresh"] .home-shell .top-submit-btn:hover {
+  color: #1C1E27 !important;
+  background: linear-gradient(180deg, #ECEEF5, #E1E4EE) !important;
+  border-color: #DFE4F1 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.98), 0 8px 16px -7px rgba(30, 34, 60, 0.22), 0 2px 4px rgba(30, 34, 60, 0.08) !important;
+}
+html[data-skin="fresh"].dark .home-shell .top-tool-btn:hover,
+html[data-skin="fresh"].dark .home-shell .top-menu-btn:hover,
+html[data-skin="fresh"].dark .home-shell .top-submit-btn:hover {
+  color: #F5F5F9 !important;
+  background: linear-gradient(180deg, #3C3E49, #32343E) !important;
+  border-color: #41434F !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.13), 0 8px 16px -7px rgba(0, 0, 0, 0.55), 0 2px 4px rgba(0, 0, 0, 0.30) !important;
+}
+/* 精选卡 tag / 图标：tag 用中性可读色；图标与站点收藏同源取 tone-N 色板 */
+html[data-skin="fresh"] .home-shell .feature-tag {
+  color: hsl(var(--brand-muted));
+}
+html[data-skin="fresh"] .home-shell .feature-icon {
+  --icon-color: hsl(var(--tone-0));
+  color: #3C3D47;
+  background: linear-gradient(155deg,
+    color-mix(in srgb, var(--icon-color) 55%, white),
+    color-mix(in srgb, var(--icon-color) 78%, white));
+  border-color: hsl(var(--brand-line));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 0 rgba(60, 70, 100, 0.06), 0 6px 12px -6px rgba(40, 46, 72, 0.22), 0 2px 4px -2px rgba(40, 46, 72, 0.08);
+}
+html[data-skin="fresh"] .home-shell .feature-icon.tone-0 { --icon-color: hsl(var(--tone-0)); }
+html[data-skin="fresh"] .home-shell .feature-icon.tone-1 { --icon-color: hsl(var(--tone-1)); }
+html[data-skin="fresh"] .home-shell .feature-icon.tone-2 { --icon-color: hsl(var(--tone-2)); }
+html[data-skin="fresh"] .home-shell .feature-icon.tone-3 { --icon-color: hsl(var(--tone-3)); }
+html[data-skin="fresh"] .home-shell .feature-icon.tone-4 { --icon-color: hsl(var(--tone-4)); }
+html[data-skin="fresh"] .home-shell .feature-icon.tone-5 { --icon-color: hsl(var(--tone-5)); }
+html[data-skin="fresh"].dark .home-shell .feature-icon {
+  color: #F2F2F5;
+  background: linear-gradient(155deg, var(--icon-color), color-mix(in srgb, var(--icon-color) 82%, black));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), inset 0 -1px 0 rgba(0, 0, 0, 0.22), 0 6px 12px -6px rgba(0, 0, 0, 0.50);
+}
+/* Hero 强调字「好站」：取 webpage 青绿强调（--tag-share-fg），不随中性侧栏色变灰 */
+html[data-skin="fresh"] .home-shell .hero-title span,
+html[data-skin="fresh"] .home-shell .hero-eyebrow,
+html[data-skin="fresh"] .home-shell .stat.accent b {
+  color: #248D88;
+}
+html[data-skin="fresh"].dark .home-shell .hero-title span,
+html[data-skin="fresh"].dark .home-shell .hero-eyebrow,
+html[data-skin="fresh"].dark .home-shell .stat.accent b {
+  color: #8BD5C4;
+}

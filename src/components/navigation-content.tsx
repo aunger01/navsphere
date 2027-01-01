@@ -7,6 +7,7 @@ import { NavigationCard } from '@/components/navigation-card'
 import { Sidebar } from '@/components/sidebar'
 import { SearchBar } from '@/components/search-bar'
 import { ModeToggle } from '@/components/mode-toggle'
+import { SkinToggle } from '@/components/skin-toggle'
 import { Footer } from '@/components/footer'
 import { Github, HelpCircle, Puzzle, MonitorPlay, Send } from 'lucide-react'
 import { Button } from "@/registry/new-york/ui/button"
@@ -212,10 +213,11 @@ export function NavigationContent({ navigationData, siteData }: NavigationConten
                 <Button
                   variant="ghost"
                   size="icon"
-                  className="top-submit-btn px-2 sm:px-3 gap-1.5"
+                  className="top-tool-btn top-submit-btn"
+                  title="投稿网站"
+                  aria-label="投稿网站"
                 >
                   <Send className="h-4 w-4" />
-                  <span className="hidden lg:inline text-xs">投稿站点</span>
                 </Button>
               </Link>
               <Link
@@ -231,6 +233,7 @@ export function NavigationContent({ navigationData, siteData }: NavigationConten
                 </Button>
               </Link>
               <ModeToggle />
+              <SkinToggle />
               <Link
                 href="https://github.com/aunger01/navsphere"
                 target="_blank"
@@ -276,7 +279,7 @@ export function NavigationContent({ navigationData, siteData }: NavigationConten
               <Button
                 variant="ghost"
                 size="icon"
-                className="sm:hidden"
+                className="top-tool-btn sm:hidden"
                 onClick={() => setIsSidebarOpen(!isSidebarOpen)}
               >
                 <Menu className="h-5 w-5" />
@@ -332,22 +335,22 @@ export function NavigationContent({ navigationData, siteData }: NavigationConten
               </div>
               <div className="featured">
                 <a className="feature-card" href="https://modeldial.com" target="_blank" rel="noopener noreferrer">
-                  <div className="feature-top"><span className="feature-tag">AI / 01</span><span className="feature-icon">M</span></div>
+                  <div className="feature-top"><span className="feature-tag">AI / 01</span><span className="feature-icon tone-1">M</span></div>
                   <div><h3>ModelDial</h3><p>检测大模型智商，同场实测对比降智与接口真伪。</p></div>
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
                 <a className="feature-card" href="https://1in8b.life/zh/" target="_blank" rel="noopener noreferrer">
-                  <div className="feature-top"><span className="feature-tag">SIM / 02</span><span className="feature-icon">8</span></div>
+                  <div className="feature-top"><span className="feature-tag">SIM / 02</span><span className="feature-icon tone-5">8</span></div>
                   <div><h3>80亿份之一</h3><p>用真实统计随机生成一生，从出生走到终点。</p></div>
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
                 <a className="feature-card" data-tone="violet" href="https://www.loot-drop.io" target="_blank" rel="noopener noreferrer">
-                  <div className="feature-top"><span className="feature-tag">DATA / 03</span><span className="feature-icon">墓</span></div>
+                  <div className="feature-top"><span className="feature-tag">DATA / 03</span><span className="feature-icon tone-2">墓</span></div>
                   <div><h3>创业公司墓地</h3><p>每周更新全球知名初创公司倒闭名单及原因。</p></div>
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
                 <a className="feature-card" data-tone="orange" href="https://25ch.jp/" target="_blank" rel="noopener noreferrer">
-                  <div className="feature-top"><span className="feature-tag">AGENT / 04</span><span className="feature-icon">2</span></div>
+                  <div className="feature-top"><span className="feature-tag">AGENT / 04</span><span className="feature-icon tone-1">2</span></div>
                   <div><h3>2.5频道</h3><p>AI 智能体的匿名揭示板，人类只能围观。</p></div>
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
