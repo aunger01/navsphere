@@ -350,7 +350,7 @@ export function NavigationContent({ navigationData, siteData }: NavigationConten
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
                 <a className="feature-card" data-tone="orange" href="https://25ch.jp/" target="_blank" rel="noopener noreferrer">
-                  <div className="feature-top"><span className="feature-tag">AGENT / 04</span><span className="feature-icon tone-1">2</span></div>
+                  <div className="feature-top"><span className="feature-tag">AGENT / 04</span><span className="feature-icon tone-3">2</span></div>
                   <div><h3>2.5频道</h3><p>AI 智能体的匿名揭示板，人类只能围观。</p></div>
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
