@@ -901,10 +901,24 @@
 }
 .home-shell .feature-tag { color: var(--tone); font-size: 9px; }
 .home-shell .feature-icon {
-  color: var(--tone);
-  background: color-mix(in srgb, var(--tone) 12%, transparent);
-  border: 1px solid color-mix(in srgb, var(--tone) 20%, transparent);
+  --icon-color: var(--tone);
+  color: var(--icon-color);
+  background: color-mix(in srgb, var(--icon-color) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--icon-color) 20%, transparent);
 }
+/* 精选图标/标签按站点收藏 toneOf(title) 同源取色，避免前两卡撞色 */
+.home-shell .feature-icon.tone-0 { --icon-color: hsl(var(--tone-0)); }
+.home-shell .feature-icon.tone-1 { --icon-color: hsl(var(--tone-1)); }
+.home-shell .feature-icon.tone-2 { --icon-color: hsl(var(--tone-2)); }
+.home-shell .feature-icon.tone-3 { --icon-color: hsl(var(--tone-3)); }
+.home-shell .feature-icon.tone-4 { --icon-color: hsl(var(--tone-4)); }
+.home-shell .feature-icon.tone-5 { --icon-color: hsl(var(--tone-5)); }
+html:not([data-skin="fresh"]) .home-shell .feature-card:has(.feature-icon.tone-0) .feature-tag { color: hsl(var(--tone-0)); }
+html:not([data-skin="fresh"]) .home-shell .feature-card:has(.feature-icon.tone-1) .feature-tag { color: hsl(var(--tone-1)); }
+html:not([data-skin="fresh"]) .home-shell .feature-card:has(.feature-icon.tone-2) .feature-tag { color: hsl(var(--tone-2)); }
+html:not([data-skin="fresh"]) .home-shell .feature-card:has(.feature-icon.tone-3) .feature-tag { color: hsl(var(--tone-3)); }
+html:not([data-skin="fresh"]) .home-shell .feature-card:has(.feature-icon.tone-4) .feature-tag { color: hsl(var(--tone-4)); }
+html:not([data-skin="fresh"]) .home-shell .feature-card:has(.feature-icon.tone-5) .feature-tag { color: hsl(var(--tone-5)); }
 .home-shell .feature-card h3 { margin-top: 20px; }
 
 /* ---------- 小屏细节（研究稿 820 / 560 断点） ---------- */

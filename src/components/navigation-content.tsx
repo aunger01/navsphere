@@ -345,7 +345,7 @@ export function NavigationContent({ navigationData, siteData }: NavigationConten
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
                 <a className="feature-card" data-tone="violet" href="https://www.loot-drop.io" target="_blank" rel="noopener noreferrer">
-                  <div className="feature-top"><span className="feature-tag">DATA / 03</span><span className="feature-icon tone-2">墓</span></div>
+                  <div className="feature-top"><span className="feature-tag">DATA / 03</span><span className="feature-icon tone-2">创</span></div>
                   <div><h3>创业公司墓地</h3><p>每周更新全球知名初创公司倒闭名单及原因。</p></div>
                   <span className="feature-ext" aria-hidden="true">↗</span>
                 </a>
