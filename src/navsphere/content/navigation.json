@@ -218,14 +218,6 @@
               "enabled": true
             },
             {
-              "id": "66_50",
-              "title": "POKI",
-              "href": "https://poki.bot",
-              "description": "能真正接管并操控 iPhone 的 iOS Agent",
-              "icon": "",
-              "enabled": true
-            },
-            {
               "id": "66_53",
               "title": "Muse AI",
               "href": "https://muse.ai",
@@ -676,6 +668,14 @@
               "href": "https://github.com/shinyflvre/Mate-Engine",
               "description": "3D AI 桌面伴侣",
               "id": "66_35",
+              "icon": "",
+              "enabled": true
+            },
+            {
+              "id": "66_50",
+              "title": "POKI",
+              "href": "https://poki.bot",
+              "description": "能真正接管并操控 iPhone 的 iOS Agent",
               "icon": "",
               "enabled": true
             }
