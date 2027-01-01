@@ -167,7 +167,7 @@ export function VideoContent({ navigationData, siteData }: VideoContentProps) {
                 <div className="px-3 sm:px-6 py-3 sm:py-6">
                     <div className="space-y-6">
                         {navigationData.navigationItems.map((category) => (
-                            <section key={category.id} id={category.id} className="scroll-m-16">
+                            <section key={category.id} id={category.id} className="scroll-anchor scroll-m-16">
                                 <div className="space-y-4">
                                     <h2 className="text-base font-medium tracking-tight">
                                         {category.title}
@@ -175,7 +175,7 @@ export function VideoContent({ navigationData, siteData }: VideoContentProps) {
 
                                     {category.subCategories && category.subCategories.length > 0 ? (
                                         category.subCategories.map((subCategory) => (
-                                            <div key={subCategory.id} id={subCategory.id} className="space-y-3">
+                                            <div key={subCategory.id} id={subCategory.id} className="scroll-anchor space-y-3">
                                                 <h3 className="text-sm font-medium text-muted-foreground">
                                                     {subCategory.title}
                                                 </h3>
