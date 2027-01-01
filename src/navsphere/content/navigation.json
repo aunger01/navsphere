@@ -1422,6 +1422,14 @@
               "enabled": true
             },
             {
+              "title": "有据",
+              "href": "https://chinafactcheck.com",
+              "description": "中文国际资讯事实核查",
+              "id": "58_9",
+              "icon": "",
+              "enabled": true
+            },
+            {
               "id": "5_3",
               "title": "吾爱破解网",
               "href": "https://www.52pojie.cn/",
@@ -8087,14 +8095,6 @@
               "href": "https://315.cca.org.cn",
               "description": "消费者投诉平台",
               "id": "58_8",
-              "icon": "",
-              "enabled": true
-            },
-            {
-              "title": "有据",
-              "href": "https://chinafactcheck.com",
-              "description": "中文国际资讯事实核查",
-              "id": "58_9",
               "icon": "",
               "enabled": true
             }
