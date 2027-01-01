@@ -834,7 +834,8 @@
 
 /* ---------- 区块：研究稿 42px 间距 + 92px 滚动留白 ---------- */
 .home-shell .section { margin-top: 42px; }
-.home-shell section[id] { scroll-margin-top: 92px; }
+.home-shell section[id],
+.scroll-anchor[id] { scroll-margin-top: 92px; }
 
 /* ---------- Hero：24px 圆角 + 研究稿投影 + 标题上限 58px ---------- */
 .home-shell .hero {
