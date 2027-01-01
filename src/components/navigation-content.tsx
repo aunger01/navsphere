@@ -377,7 +377,7 @@ export function NavigationContent({ navigationData, siteData }: NavigationConten
                   {/* 二级分类及其站点 */}
                   {category.subCategories && category.subCategories.length > 0 &&
                     category.subCategories.map((subCategory) => (
-                      <div key={subCategory.id} id={subCategory.id} className="space-y-3">
+                      <div key={subCategory.id} id={subCategory.id} className="scroll-anchor space-y-3">
                         <h3 className="subhead">
                           {subCategory.title}
                         </h3>
